@@ -511,7 +511,7 @@
   },
   "CIEL HR Services": {
     "ats": "custom",
-    "careers": "https://www.cielhr.com/careers",
+    "careers": "https://www.cielhr.com/jobs",
     "slug": "",
     "source": "custom portal"
   },
@@ -703,9 +703,9 @@
   },
   "Coingape": {
     "ats": "custom",
-    "careers": "https://coingape.com",
+    "careers": "https://coingape.com/careers/",
     "slug": "",
-    "source": "unreachable"
+    "source": "custom portal"
   },
   "Collabora": {
     "ats": "lever",
@@ -1087,7 +1087,7 @@
   },
   "Edaify": {
     "ats": "custom",
-    "careers": "https://edaify.com/career",
+    "careers": "https://edaify.com/company/careers",
     "slug": "",
     "source": "custom portal"
   },
@@ -1249,9 +1249,9 @@
   },
   "FMX": {
     "ats": "custom",
-    "careers": "https://www.gofmx.com/careers/",
+    "careers": "https://gofmx.com",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "FactorialHR": {
     "ats": "custom",
@@ -1711,7 +1711,7 @@
   },
   "NeoKred": {
     "ats": "custom",
-    "careers": "https://www.neokred.tech/",
+    "careers": "https://www.neokred.tech",
     "slug": "",
     "source": "custom portal"
   },
