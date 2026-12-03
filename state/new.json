@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "title": "Sr. Backend Engineer",
+  "location": "India",
+  "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+  "posted_at": "2026-12-02T23:11:51.863000+00:00",
+  "description": "AI at Zapier At Zapier , we build and use automation every day to make work more efficient, creative, and human. So if you\u2019re using AI tools while applying here - that\u2019s great! We just ask that you use them responsibly and transparently . Check out our guidance on How to Collaborate with AI During Zapier\u2019s Hiring Process , including how to use AI tools like ChatGPT, Claude, Gemini, or others during our hiring process - and when not to. Job Posted: December 2, 2026 Location: Remote, anywhere in India Hours: India time zone, with at least two days a week of overlap with US partners Hi there! Zapier is growing, and the way we build software is changing with it. We're expanding what we can do for enterprise teams, using AI in how we build every day. Zapier is where AI agents get real work done. Our MCP server connects Claude, ChatGPT and Cursor to 9,000+ apps, and Next Gen Zaps (in early access) turn what you build there into automation that runs on its own, recovers when a step breaks, and gets cheaper over time. Join us to build it, using AI every day. We're hiring a Senior Software Engineer to join our Platform Experience team. Platform Experience is part of ZIP (Zapier Internal Platforms), the group that builds the foundations everyone else at Zapier builds on: how services get created, tested, deployed, watched and fixed. Think of it as building the roads, so product teams can focus on where they're going. Our team, a small one based in India, owns Zapier's Internal Developer Platform: the tools, templates and automations that 200+ Zapier engineers use every day to build, ship and run services. Those engineers are our customers. A few ideas shape how we work: A paved road, not a mandate. Our recommended way should be so smooth that teams choose it, and they can step off it when they have a good reason. Reliability and observability by default. They're built in from the start, not added after the first incident. Everything as code. Configuration and infrastructure live in version control, so every change can be reviewed. Do you build systems and services with a platform mindset and go deep into the infrastructure when needed? Do you want to improve the developer experience at Zapier by making the right way the easy way? Then keep reading. What you'll do You'll own problems, not just tasks, and on a small team spread across time zones you'll often be the technical lead in the room. Build and run the backend behind our self-service platform. You'll design, build and run the services, APIs and automations that let engineers create and ship services without filing a ticket. Most of your time goes to shipping production code. Our stack includes OpsLevel, GitLab CI, ArgoCD, Helm, Kubernetes, Terraform and Grafana. Experience with any of them helps, and comparable tools count too. Take problems from half-defined to adopted. You'll own a project from the first conversation through rollout, spot risks early, and make sure the work is really done: tested, observable and ready for production. If the evidence says stop, you'll say so, even on your own work. Set technical direction. You'll lead design for your projects, write clear design docs, and weigh performance, cost and developer experience. That includes holding the line when AI-generated code pulls toward patterns we're moving away from. Experience building testing and guardrails for AI-assisted codebases is a plus. Work with your customers, and across engineering. You'll talk directly with the engineers who use the platform, track adoption and support volume against a baseline, and partner with teams like Infrastructure, Cloud and Security. When a problem reaches beyond our team, you'll build the case and drive the outcome. Raise the bar. You'll collaborate across the senior engineers of your zone, review code and designs, coach more junior engineers, build patterns other engineers reuse, and set testing and architecture standards for your area. You'll also share what works in AI-assisted development, like shared configuration and team workflows. Keep it reliable. You'll join the on-call rotation, help triage incidents and support requests, and see postmortem follow-ups through. You'll design for day two from the start. About you You've built and run production backend systems. You've typically spent 8+ years building and running backend systems and APIs, ideally in TypeScript, Node.js or Python. Years are a rough guide; the scope you've owned tells us more. You're comfortable around the application. You have good exposure to the stack around it, such as Kubernetes, Helm, ArgoCD, GitLab CI, Terraform, Vault and Grafana Cloud. Comparable tools count too. A few things are a plus. Experience with OpsLevel or similar Internal Developer Platforms, and with OpenTelemetry (Grafana Telemetry would be a big plus). You listen to the people you build for. Our users are engineers, and the platform only wins if it's the easiest path for them. You talk to the engineers who use your work and let them change your plans. Time on an internal developer platform or developer experience team is a plus. You do well when things are loosely defined. The team is early in this chapter, so there's real room to shape how things work. Some of your best work will start as a question or a rough idea from another engineer, and you'll turn it into something that works. You've done this before, in a space with little process and loose requirements, and made it work. Being the first or only owner of a system, or working in a high-growth, distributed and async-first environment, will have prepared you well. You own the outcome, not just the task. A platform nobody adopts hasn't done its job, which is why we measure adoption. You take responsibility from defining the problem through production and adoption, and you keep people posted along the way. You've also debugged complex systems, improved reliability, and taken part in on-call or incident response. You hold a position, an \u20b964,10,100 \u2013 \u20b996,15,100 \u2022 Offers Equity \u2022 Offers Bonus",
+  "department": "Engineering",
+  "veto": null,
+  "skill_gaps": [
+   "go",
+   "terraform"
+  ],
+  "flags": [],
+  "age_days": 0,
+  "location_tier": 4,
+  "location_label": "India",
+  "experience_bucket": 2,
+  "experience_note": "Senior title",
+  "salary_lpa": null,
+  "match_score": 42,
+  "match_hits": [
+   "backend engineer",
+   "typescript",
+   "kubernetes",
+   "guardrails",
+   "telemetry",
+   "python"
+  ],
+  "company": "Zapier",
+  "company_tier": "global",
+  "portal": "ashby",
+  "id": "b6c10ce5dc0e4170",
+  "first_seen": "2026-12-03T02:45:13.094855+00:00",
+  "is_new": true,
+  "days_listed": 0
+ }
+]
