@@ -1,21 +1,11 @@
 {
- "generated_at": "2026-12-03T02:45:13.094855+00:00",
+ "generated_at": "2026-12-04T04:38:16.556808+00:00",
  "cadence": "daily",
  "companies_checked": 174,
  "companies_total": 347,
  "companies_failed": {
-  "10up": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Ably": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Ace Turtle": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Adeva": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Adobe": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs'",
-  "Amazon": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Appinventiv": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Automattic": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Axelerant": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "BairesDev": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Bank of America": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-us/jobs'",
-  "Bijnis": "HTTPStatusError: Client error '402 Payment Required' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Bitovi": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Blackstone": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs'",
   "Bloc": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://osv-chegg.wd5.myworkdayjobs.com/wday/cxs/osv-chegg/Chegg/jobs'",
@@ -28,6 +18,7 @@
   "ClearTax": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Clevertech": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "CodeSandbox": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
+  "Comet": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/comet/jobs?content=true'",
   "Cropin": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Crossover": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "CrowdStrike": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs'",
@@ -63,7 +54,6 @@
   "Hasura": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Heidrick & Struggles India": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://heidrick.wd1.myworkdayjobs.com/wday/cxs/heidrick/heidrickandstruggles/jobs'",
   "Jupiter": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Kelly Services India": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://kellyservices.wd503.myworkdayjobs.com/wday/cxs/kellyservices/corporatecareers-kellyservic",
   "Khatabook": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Mastercard": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs'",
   "Microsoft": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
@@ -87,11 +77,11 @@
   "Zypp Electric": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "redBus": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'"
  },
- "postings_seen": 3835,
+ "postings_seen": 3892,
  "duplicates_merged": 0,
- "matches": 59,
+ "matches": 62,
  "vetoed": {},
- "new_today": 1,
+ "new_today": 3,
  "closed_since": 1,
  "jobs": [
   {
@@ -99,7 +89,7 @@
    "location": "Remote - India",
    "url": "https://www.coinbase.com/careers/positions/7985187",
    "posted_at": "2026-11-18T09:32:27-05:00",
-   "description": "div class= content-intro p Ready to do the most impactful work of your career? span a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a /span is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions /p /div p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea data-pm-slice= 1 3 [] The CX Intelligence team is part of Coinbase\u2019s Enterprise Applications and Architecture org and builds the customer-facing and internal CX experiences that connect the Help Center, chatbots (CBCB), and agent workflows. The team owns the multi-agent platform that powers Coinbase chat, Help Center, and agent tooling, partnering closely with Conversation Design, CX, and engineering teams to deliver secure, compliant, and scalable AI-powered support. Our work helps customers get answers faster while enabling agents to resolve cases more effectively. /p p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea We are hiring an IC4 Machine Learning Engineer to help evolve our conversational ecosystem by building a seamless hybrid vendor-internal chatbot experience. You will contribute to the design and implementation of a unified orchestration layer that coordinates interactions between vendor AI, internal multi-agent systems, and human participants. This role is ideal for someone who enjoys solving complex ML systems problems, building reliable handoff logic across LLM frameworks, and shipping AI-enabled products that are measurable and scalable. /p h4 class= wnfdnth _1ibi0s33y _1ibi0s34u What you&#39;ll do: /h4 ul class= wnfdnte li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Build and improve the orchestration layer that manages state transitions, context sharing, and intent routing across vendor and internal LLM frameworks in a distributed conversational environment. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Develop production-grade Python services that bridge advanced AI and ML capabilities with reliable customer-facing products. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Drive well-scoped ML projects from design through delivery, balancing technical trade-offs and collaborating across teams. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Contribute to system design, coding standards, and AI/ML development best practices across the team. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Partner with engineers and cross-functional stakeholders to build secure, scalable, and high-performing AI-enabled experiences. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Participate in design reviews and help ensure features meet Coinbase standards for security, compliance, and performance. /p /li /ul h4 class= wnfdnth _1ibi0s33y _1ibi0s34u nbsp; /h4 h4 class= wnfdnth _1ibi0s33y _1ibi0s34u Required Skills and Experience: /h4 ul class= wnfdnte li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea 2+ years of professional experience in machine learning and software engineering, with experience shipping production-grade ML services. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Hands-on experience building with modern AI architectures such as LLMs and deep learning, and familiarity with tools such as LangGraph, LangSmith, Google ADK, Vertex AI, or AWS Bedrock. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Strong proficiency in Python and the ability to write clean, maintainable, well-tested production code. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Working knowledge in at least one domain such as NLP, information retrieval, computer vision, or statistical modeling. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Ability to write technical design documents and communicate ML system designs clearly to cross-functional stakeholders. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Uses generative AI responsibly, applying human oversight to deliver business-ready outputs and measurable improvements in efficiency, cost, and quality. /p /li /ul div id= fortidlp-input-element-parent /div div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b94,408,400 /span span class= divider mdash; /span span \u20b94,408,400 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualif",
+   "description": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea data-pm-slice= 1 3 [] The CX Intelligence team is part of Coinbase\u2019s Enterprise Applications and Architecture org and builds the customer-facing and internal CX experiences that connect the Help Center, chatbots (CBCB), and agent workflows. The team owns the multi-agent platform that powers Coinbase chat, Help Center, and agent tooling, partnering closely with Conversation Design, CX, and engineering teams to deliver secure, compliant, and scalable AI-powered support. Our work helps customers get answers faster while enabling agents to resolve cases more effectively. /p p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea We are hiring an IC4 Machine Learning Engineer to help evolve our conversational ecosystem by building a seamless hybrid vendor-internal chatbot experience. You will contribute to the design and implementation of a unified orchestration layer that coordinates interactions between vendor AI, internal multi-agent systems, and human participants. This role is ideal for someone who enjoys solving complex ML systems problems, building reliable handoff logic across LLM frameworks, and shipping AI-enabled products that are measurable and scalable. /p h4 class= wnfdnth _1ibi0s33y _1ibi0s34u What you&#39;ll do: /h4 ul class= wnfdnte li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Build and improve the orchestration layer that manages state transitions, context sharing, and intent routing across vendor and internal LLM frameworks in a distributed conversational environment. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Develop production-grade Python services that bridge advanced AI and ML capabilities with reliable customer-facing products. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Drive well-scoped ML projects from design through delivery, balancing technical trade-offs and collaborating across teams. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Contribute to system design, coding standards, and AI/ML development best practices across the team. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Partner with engineers and cross-functional stakeholders to build secure, scalable, and high-performing AI-enabled experiences. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Participate in design reviews and help ensure features meet Coinbase standards for security, compliance, and performance. /p /li /ul h4 class= wnfdnth _1ibi0s33y _1ibi0s34u nbsp; /h4 h4 class= wnfdnth _1ibi0s33y _1ibi0s34u Required Skills and Experience: /h4 ul class= wnfdnte li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea 2+ years of professional experience in machine learning and software engineering, with experience shipping production-grade ML services. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Hands-on experience building with modern AI architectures such as LLMs and deep learning, and familiarity with tools such as LangGraph, LangSmith, Google ADK, Vertex AI, or AWS Bedrock. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Strong proficiency in Python and the ability to write clean, maintainable, well-tested production code. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Working knowledge in at least one domain such as NLP, information retrieval, computer vision, or statistical modeling. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Ability to write technical design documents and communicate ML system designs clearly to cross-functional stakeholders. /p /li li class= wnfdntd _1ibi0s33w p class= wnfdntt _1ibi0s3f5 _1ibi0s3ce _1ibi0s3ea Uses generative AI responsibly, applying human oversight to deliver business-ready outputs and measurable improvements in efficiency, cost, and quality. /p /li /ul div id= fortidlp-input-element-parent /div div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b94,408,400 /span span class= divider mdash; /span span \u20b94,408,400 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal",
    "department": "Machine Learning",
    "veto": null,
    "skill_gaps": [
@@ -107,7 +97,7 @@
     "bedrock"
    ],
    "flags": [],
-   "age_days": 14,
+   "age_days": 15,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 0,
@@ -120,8 +110,8 @@
     "multi-agent",
     "langgraph",
     "python",
-    "llm",
-    "aws"
+    "aws",
+    "llm"
    ],
    "company": "Coinbase",
    "company_tier": "global",
@@ -129,14 +119,14 @@
    "id": "972d24ce152b4464",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer, Security Platform",
    "location": "Remote - India",
    "url": "https://www.coinbase.com/careers/positions/8165441",
    "posted_at": "2026-12-01T12:17:00-05:00",
-   "description": "div class= content-intro p Ready to do the most impactful work of your career? span a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a /span is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions /p /div p Coinbase stores a large amount of digital currency making us a top tier target on the internet. Security is core to our mission and has been a key competitive differentiator for us as we scale. Security Platform Engineering ( SPE ) team is building platform capabilities for a variety of security use cases critical for security, compliance and privacy at Coinbase. Some of the key functional areas we are developing capabilities for are secrets and key management, identity access and management, onchain security, policy and risk management, vulnerabilities management enabling our product, compliance, security and services teams to protect Coinbase and our customers. /p p strong What you\u2019ll do: nbsp; /strong /p ul li Architect and develop platform for security platform engineering org /li li Provide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps /li li Build new services to meet critical product and business needs using Golang / Java /li li Design scalable systems to solve novel problems with modern cloud technology and industry best practices. /li li Manage individual projects priorities, deadlines and deliverables with your technical expertise /li li Mentor and train other team members on design techniques and coding standards /li li Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. /li li Work with engineers, designers, product managers and senior leadership to turn our product and technical vision into a tangible roadmap every quarter. /li li Write high quality, well tested code to meet the needs of your customers. Debugging extremely difficult technical problems, and making systems and products both work better and are easier to deploy, own, operate and diagnose. /li li Review all feature designs within your product area and across the company for cross-cutting projects. Be an owner of the security, safety, scale, operational integrity, and architectural clarity of these designs. /li /ul p strong Required Skills and Experience: /strong /p ul li You have at least 3+ years of experience in software engineering /li li You\u2019ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. /li li You write high quality, well tested code to meet the needs of your customers. /li li You\u2019re passionate about building an open financial system that brings the world together. /li li You possess strong technical skills for system design and coding /li li Excellent written and verbal communication skills, and a bias toward open, transparent cultural practices. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li /ul p em Position ID: nbsp; /em P77743 /p p em #LI-Remote /em /p div id= fortidlp-input-element-parent /div div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b94,408,400 /span span class= divider mdash; /span span \u20b94,408,400 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong US Applicants: /strong View a href= https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf Employee Rights /a , a href= https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf Know Your Rights /a , and a href= https://static-assets.coinbase.com/e-verify.pdf E-Verify /a Notice of Participation. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Accommodations: /strong If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. nbsp;Need screen reading technology? a href= https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn Click here /a to dow",
+   "description": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p Coinbase stores a large amount of digital currency making us a top tier target on the internet. Security is core to our mission and has been a key competitive differentiator for us as we scale. Security Platform Engineering ( SPE ) team is building platform capabilities for a variety of security use cases critical for security, compliance and privacy at Coinbase. Some of the key functional areas we are developing capabilities for are secrets and key management, identity access and management, onchain security, policy and risk management, vulnerabilities management enabling our product, compliance, security and services teams to protect Coinbase and our customers. /p p strong What you\u2019ll do: nbsp; /strong /p ul li Architect and develop platform for security platform engineering org /li li Provide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps /li li Build new services to meet critical product and business needs using Golang / Java /li li Design scalable systems to solve novel problems with modern cloud technology and industry best practices. /li li Manage individual projects priorities, deadlines and deliverables with your technical expertise /li li Mentor and train other team members on design techniques and coding standards /li li Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. /li li Work with engineers, designers, product managers and senior leadership to turn our product and technical vision into a tangible roadmap every quarter. /li li Write high quality, well tested code to meet the needs of your customers. Debugging extremely difficult technical problems, and making systems and products both work better and are easier to deploy, own, operate and diagnose. /li li Review all feature designs within your product area and across the company for cross-cutting projects. Be an owner of the security, safety, scale, operational integrity, and architectural clarity of these designs. /li /ul p strong Required Skills and Experience: /strong /p ul li You have at least 3+ years of experience in software engineering /li li You\u2019ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. /li li You write high quality, well tested code to meet the needs of your customers. /li li You\u2019re passionate about building an open financial system that brings the world together. /li li You possess strong technical skills for system design and coding /li li Excellent written and verbal communication skills, and a bias toward open, transparent cultural practices. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li /ul p em Position ID: nbsp; /em P77743 /p p em #LI-Remote /em /p div id= fortidlp-input-element-parent /div div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b94,408,400 /span span class= divider mdash; /span span \u20b94,408,400 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong US Applicants: /strong View a href= https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf Employee Rights /a , a href= https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf Know Your Rights /a , and a href= https://static-assets.coinbase.com/e-verify.pdf E-Verify /a Notice of Participation. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Accommodations: /strong If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. nbsp;Need screen reading technology? a href= https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmlj",
    "department": "Security & Privacy",
    "veto": null,
    "skill_gaps": [
@@ -144,7 +134,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 1,
+   "age_days": 2,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 0,
@@ -160,7 +150,7 @@
    "id": "486ab52c4ff4a137",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer - Secure Container Images",
@@ -175,9 +165,9 @@
     "rust"
    ],
    "flags": [
-    "posted 99 days ago"
+    "posted 100 days ago"
    ],
-   "age_days": 99,
+   "age_days": 100,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 0,
@@ -187,8 +177,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "python",
     "docker",
+    "python",
     "ci/cd"
    ],
    "company": "Canonical",
@@ -197,7 +187,7 @@
    "id": "210e4fe5a367aeda",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
@@ -211,9 +201,9 @@
     "rust"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 0,
@@ -231,14 +221,14 @@
    "id": "5f91dffa74c5f3b2",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Senior Machine Learning Engineer",
    "location": "Remote - India",
    "url": "https://www.coinbase.com/careers/positions/7739592",
    "posted_at": "2026-11-18T09:32:22-05:00",
-   "description": "div class= content-intro p Ready to do the most impactful work of your career? span a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a /span is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions /p /div p The CX Intelligence team is part of Coinbase\u2019s Enterprise Applications and Architecture org and builds the customer-facing and internal CX experiences that connect the Help Center, chatbots (CBCB), and agent workflows. The team owns the multi-agent platform which powers coinbase chat, Help Center and agent tooling surfaces, partnering closely with Conversation Design, CX, and other Engg teams to deliver secure, compliant, and scalable AI-powered support. Our work provides the trusted and accurate automated and agent-assisted experiences\u2014helping customers get answers faster while enabling human agents to resolve cases more effectively. br br We are hiring an IC5 Machine Learning Engineer to drive the evolution of our conversational ecosystem by building a seamless hybrid vendor-internal chatbot experience. You will lead the design and implementation of a sophisticated unified orchestration layer that coordinates interactions between vendor AI, internal multi-agent systems, and human participants. This role is pivotal in managing complex state transitions, context sharing, and intent routing across a distributed environment. You\u2019ll thrive here if you enjoy high ownership, architecting complex hand-off logic between disparate LLM frameworks, and building reliable AI-enabled products that are fast, measurable, and scalable. /p p class= mb-2 whitespace-pre-wrap strong What you&#39;ll do: /strong /p ul li Architect and deploy the orchestration layer that manages state transitions, context sharing, and intent routing across vendor and internal LLM frameworks in a distributed conversational environment. /li li Build production-grade Python services that bridge advanced ML/AI research with reliable, measurable customer-facing products. /li li Lead end-to-end project execution for complex ML initiatives, managing priorities, technical trade-offs, and cross-functional dependencies from design through delivery. /li li Establish best practices for system design, coding standards, and AI/ML development workflows across the team. /li li Mentor engineers on architectural integrity and modern AI/ML patterns, raising the technical bar for the broader team. /li li Conduct design reviews to ensure every feature meets Coinbase&#39;s standards for security, scalability, and performance. /li /ul p class= mb-2 whitespace-pre-wrap strong Required Skills and Experience: /strong /p ul li 5+ years of professional experience in machine learning and software engineering, with a track record of shipping production-grade ML services at scale. /li li Hands-on expertise building with modern AI architectures (LLMs, deep learning) and the generative AI ecosystem, including frameworks such as LangGraph, LangSmith, Google ADK, Vertex AI, or AWS Bedrock. /li li Deep proficiency in Python with demonstrated ability to write clean, maintainable, highly-tested production code. /li li Specialized knowledge in at least one domain: NLP, information retrieval, computer vision, or advanced statistical modeling. /li li Proven ability to write technical design documents and present ML system architectures to cross-functional stakeholders, translating complex technical concepts for non-technical audiences. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li li Demonstrates the ability to responsibly use generative AI tools and copilots (e.g., LibreChat, Gemini, Glean) in daily workflows, continuously learn as tools evolve, and apply human\u2011in\u2011the\u2011loop practices to deliver business\u2011ready outputs and drive measurable improvements in efficiency, cost, and quality. /li /ul div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b96,612,600 /span span class= divider mdash; /span span \u20b96,612,600 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong U",
+   "description": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p The CX Intelligence team is part of Coinbase\u2019s Enterprise Applications and Architecture org and builds the customer-facing and internal CX experiences that connect the Help Center, chatbots (CBCB), and agent workflows. The team owns the multi-agent platform which powers coinbase chat, Help Center and agent tooling surfaces, partnering closely with Conversation Design, CX, and other Engg teams to deliver secure, compliant, and scalable AI-powered support. Our work provides the trusted and accurate automated and agent-assisted experiences\u2014helping customers get answers faster while enabling human agents to resolve cases more effectively. br br We are hiring an IC5 Machine Learning Engineer to drive the evolution of our conversational ecosystem by building a seamless hybrid vendor-internal chatbot experience. You will lead the design and implementation of a sophisticated unified orchestration layer that coordinates interactions between vendor AI, internal multi-agent systems, and human participants. This role is pivotal in managing complex state transitions, context sharing, and intent routing across a distributed environment. You\u2019ll thrive here if you enjoy high ownership, architecting complex hand-off logic between disparate LLM frameworks, and building reliable AI-enabled products that are fast, measurable, and scalable. /p p class= mb-2 whitespace-pre-wrap strong What you&#39;ll do: /strong /p ul li Architect and deploy the orchestration layer that manages state transitions, context sharing, and intent routing across vendor and internal LLM frameworks in a distributed conversational environment. /li li Build production-grade Python services that bridge advanced ML/AI research with reliable, measurable customer-facing products. /li li Lead end-to-end project execution for complex ML initiatives, managing priorities, technical trade-offs, and cross-functional dependencies from design through delivery. /li li Establish best practices for system design, coding standards, and AI/ML development workflows across the team. /li li Mentor engineers on architectural integrity and modern AI/ML patterns, raising the technical bar for the broader team. /li li Conduct design reviews to ensure every feature meets Coinbase&#39;s standards for security, scalability, and performance. /li /ul p class= mb-2 whitespace-pre-wrap strong Required Skills and Experience: /strong /p ul li 5+ years of professional experience in machine learning and software engineering, with a track record of shipping production-grade ML services at scale. /li li Hands-on expertise building with modern AI architectures (LLMs, deep learning) and the generative AI ecosystem, including frameworks such as LangGraph, LangSmith, Google ADK, Vertex AI, or AWS Bedrock. /li li Deep proficiency in Python with demonstrated ability to write clean, maintainable, highly-tested production code. /li li Specialized knowledge in at least one domain: NLP, information retrieval, computer vision, or advanced statistical modeling. /li li Proven ability to write technical design documents and present ML system architectures to cross-functional stakeholders, translating complex technical concepts for non-technical audiences. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li li Demonstrates the ability to responsibly use generative AI tools and copilots (e.g., LibreChat, Gemini, Glean) in daily workflows, continuously learn as tools evolve, and apply human\u2011in\u2011the\u2011loop practices to deliver business\u2011ready outputs and drive measurable improvements in efficiency, cost, and quality. /li /ul div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b96,612,600 /span span class= divider mdash; /span span \u20b96,612,600 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span s",
    "department": "Enterprise Applications",
    "veto": null,
    "skill_gaps": [
@@ -246,7 +236,7 @@
     "bedrock"
    ],
    "flags": [],
-   "age_days": 14,
+   "age_days": 15,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 1,
@@ -259,8 +249,8 @@
     "multi-agent",
     "langgraph",
     "python",
-    "llm",
-    "aws"
+    "aws",
+    "llm"
    ],
    "company": "Coinbase",
    "company_tier": "global",
@@ -268,14 +258,14 @@
    "id": "897d874ea0f0c95e",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Senior Software Engineer - Data Platform",
    "location": "Remote - India",
    "url": "https://www.coinbase.com/careers/positions/8325213",
    "posted_at": "2026-10-30T11:23:25-04:00",
-   "description": "div class= content-intro p Ready to do the most impactful work of your career? span a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a /span is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions /p /div p The Data Platform team builds and operates systems that centralize all of Coinbase&#39;s internal and third-party data, so teams across the company can access, process, and transform it for analytics, machine learning, and end-user experiences. As a senior engineer, you will work across the full stack of our systems: foundational processing and storage, scalable pipelines, and the frameworks and internal tools that make data easy to use. nbsp; nbsp; /p p nbsp; /p p strong What you\u2019ll do: nbsp; /strong /p ul li Design, build, and operate foundational data services, including storage (cloud warehouse, data lake), orchestration (Airflow), batch processing (Spark, SQL), and streaming (Kafka). /li li Build and maintain data integration and processing SDKs used by internal services and product teams. /li li Design self-service tools so users can manage and troubleshoot their own data pipelines. /li li Build services for data security, observability, quality, cataloging, and lineage. /li li Turn requests from analysts, ML, and security teams into reusable, scalable patterns. /li /ul p nbsp; /p p strong Required Skills and Experience: /strong /p ul li 5+ years of experience in software engineering, including senior-level ownership. /li li Strong Python, Go, or Java backend development skills. /li li Hands-on experience with data systems or data pipelines. /li li Familiarity with design patterns such as scale-out, caching, key/value, and columnar storage. /li li Working knowledge of SQL and Airflow for operational data analysis. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li /ul p nbsp; /p p #LI-REMOTE /p div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b96,612,000 /span span class= divider mdash; /span span \u20b96,612,600 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong US Applicants: /strong View a href= https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf Employee Rights /a , a href= https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf Know Your Rights /a , and a href= https://static-assets.coinbase.com/e-verify.pdf E-Verify /a Notice of Participation. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Accommodations: /strong If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. nbsp;Need screen reading technology? a href= https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn Click here /a to download a free compatible screen reader and view the a href= http://www.chromevox.com/tutorial/ strong /strong tutorial /a . /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Data Privacy amp; Arbitration: /strong By submitting your application, you agree to our a href= https://www.coinbase.com/legal/applicant_privacy_notice Candidate Privacy Notice /a . US applicants: By submitting your application, you agree to a href= https://www.coinbase.com/legal/application-arbitration-agreement Arbitration of Disputes /a . br /em /span /li /ul div id= fortidlp-input-element-parent /div /div",
+   "description": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p The Data Platform team builds and operates systems that centralize all of Coinbase&#39;s internal and third-party data, so teams across the company can access, process, and transform it for analytics, machine learning, and end-user experiences. As a senior engineer, you will work across the full stack of our systems: foundational processing and storage, scalable pipelines, and the frameworks and internal tools that make data easy to use. nbsp; nbsp; /p p nbsp; /p p strong What you\u2019ll do: nbsp; /strong /p ul li Design, build, and operate foundational data services, including storage (cloud warehouse, data lake), orchestration (Airflow), batch processing (Spark, SQL), and streaming (Kafka). /li li Build and maintain data integration and processing SDKs used by internal services and product teams. /li li Design self-service tools so users can manage and troubleshoot their own data pipelines. /li li Build services for data security, observability, quality, cataloging, and lineage. /li li Turn requests from analysts, ML, and security teams into reusable, scalable patterns. /li /ul p nbsp; /p p strong Required Skills and Experience: /strong /p ul li 5+ years of experience in software engineering, including senior-level ownership. /li li Strong Python, Go, or Java backend development skills. /li li Hands-on experience with data systems or data pipelines. /li li Familiarity with design patterns such as scale-out, caching, key/value, and columnar storage. /li li Working knowledge of SQL and Airflow for operational data analysis. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li /ul p nbsp; /p p #LI-REMOTE /p div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b96,612,000 /span span class= divider mdash; /span span \u20b96,612,600 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong US Applicants: /strong View a href= https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf Employee Rights /a , a href= https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf Know Your Rights /a , and a href= https://static-assets.coinbase.com/e-verify.pdf E-Verify /a Notice of Participation. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Accommodations: /strong If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. nbsp;Need screen reading technology? a href= https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn Click here /a to download a free compatible screen reader and view the a href= http://www.chromevox.com/tutorial/ strong /strong tutorial /a . /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Data Privacy amp; Arbitration: /strong By submitting your application, you agree to our a href= https://www.coinbase.com/legal/applicant_privacy_notice Candidate Privacy Notice /a . US applicants: By submitting your application, you agree to a href= https://www.coinbase.com/legal/application-arbitration-agreement Arbitration of Disputes /a . br /em /span /li /ul div id= fortidlp-input-element-parent /div /div",
    "department": "Engineering - Data",
    "veto": null,
    "skill_gaps": [
@@ -283,7 +273,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 33,
+   "age_days": 34,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 1,
@@ -294,8 +284,8 @@
     "software engineer",
     "airflow",
     "python",
-    "kafka",
     "spark",
+    "kafka",
     "sql"
    ],
    "company": "Coinbase",
@@ -304,7 +294,7 @@
    "id": "124374c25297f533",
    "first_seen": "2026-10-28T09:53:17.948421+00:00",
    "is_new": false,
-   "days_listed": 35
+   "days_listed": 36
   },
   {
    "title": "MLOps Field Engineer",
@@ -320,9 +310,9 @@
     "kubeflow"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -331,10 +321,10 @@
    "match_score": 51,
    "match_hits": [
     "kubernetes",
-    "python",
     "mlflow",
-    "mlops",
+    "python",
     "spark",
+    "mlops",
     "aws",
     "sql"
    ],
@@ -344,7 +334,7 @@
    "id": "89a6bbd45c957422",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Python Engineer",
@@ -360,9 +350,9 @@
     "grpc"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -383,7 +373,7 @@
    "id": "5d24f8c1907d1205",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
@@ -399,9 +389,9 @@
     "clickhouse"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -412,9 +402,9 @@
     "software engineer",
     "kubernetes",
     "airflow",
-    "python",
     "mlflow",
     "docker",
+    "python",
     "aws"
    ],
    "company": "Canonical",
@@ -423,7 +413,7 @@
    "id": "3cd0e0c2f8129887",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer - Python and K8s",
@@ -435,9 +425,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -448,8 +438,8 @@
     "software engineer",
     "kubernetes",
     "real-time",
-    "python",
     "docker",
+    "python",
     "edge"
    ],
    "company": "Canonical",
@@ -458,7 +448,7 @@
    "id": "fc7005194a2a0bcf",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer - Python - Container Images",
@@ -472,9 +462,9 @@
     "go"
    ],
    "flags": [
-    "posted 99 days ago"
+    "posted 100 days ago"
    ],
-   "age_days": 99,
+   "age_days": 100,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -484,8 +474,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "python",
     "docker",
+    "python",
     "ci/cd",
     "edge"
    ],
@@ -495,7 +485,7 @@
    "id": "71a7fb06055356bb",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer, Cloud - Sustaining Engineering",
@@ -509,9 +499,9 @@
     "go"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -522,8 +512,8 @@
     "software engineer",
     "kubernetes",
     "postgresql",
-    "python",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -532,7 +522,7 @@
    "id": "6f24a2c795ced861",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer - L3 Support",
@@ -546,9 +536,9 @@
     "go"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -559,8 +549,8 @@
     "software engineer",
     "kubernetes",
     "postgresql",
-    "python",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -569,7 +559,7 @@
    "id": "b95c5600b7c162ba",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer, Sustaining Engineering",
@@ -583,9 +573,9 @@
     "go"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -596,8 +586,8 @@
     "software engineer",
     "kubernetes",
     "postgresql",
-    "python",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -606,7 +596,7 @@
    "id": "3fd2583778e05409",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Linux Devices Software Engineer",
@@ -621,9 +611,9 @@
     "rust"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -643,7 +633,7 @@
    "id": "8e35405280dd53e6",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
@@ -655,7 +645,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 10,
+   "age_days": 11,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -665,8 +655,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "python",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -675,7 +665,7 @@
    "id": "ce1d173b849babb6",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
@@ -690,7 +680,7 @@
     "golang"
    ],
    "flags": [],
-   "age_days": 13,
+   "age_days": 14,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -709,7 +699,7 @@
    "id": "0eddfe107c2f48f3",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
@@ -725,7 +715,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 16,
+   "age_days": 17,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -744,7 +734,7 @@
    "id": "8a20d9a2c4c4ffb6",
    "first_seen": "2026-11-17T12:11:40.940561+00:00",
    "is_new": false,
-   "days_listed": 15
+   "days_listed": 16
   },
   {
    "title": "Junior Ubuntu Software Engineer",
@@ -759,9 +749,9 @@
     "rust"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -780,7 +770,7 @@
    "id": "52929cfe97d8f85a",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU ",
@@ -795,9 +785,9 @@
     "rust"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -816,7 +806,7 @@
    "id": "ce408466319dc35b",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Security Software Engineer",
@@ -834,9 +824,9 @@
     "php"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -855,7 +845,36 @@
    "id": "be1de3b5e41341f4",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
+  },
+  {
+   "title": "Backend Engineer - Python",
+   "location": "Remote - India",
+   "url": "https://www.axelerant.com/careers/backend-engineer-python-remote-india",
+   "posted_at": "Open now",
+   "description": "",
+   "department": "RemoteFull-time",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": null,
+   "location_tier": 0,
+   "location_label": "Remote (India)",
+   "experience_bucket": 1,
+   "experience_note": "Years not stated",
+   "salary_lpa": null,
+   "match_score": 31,
+   "match_hits": [
+    "backend engineer",
+    "python"
+   ],
+   "company": "Axelerant",
+   "company_tier": "global",
+   "portal": "custom",
+   "id": "330b83453282e8ec",
+   "first_seen": "2026-11-16T12:00:51.804676+00:00",
+   "is_new": false,
+   "days_listed": 17
   },
   {
    "title": "Software Engineer - Solutions Engineering",
@@ -869,7 +888,7 @@
     "golang"
    ],
    "flags": [],
-   "age_days": 21,
+   "age_days": 22,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -887,7 +906,7 @@
    "id": "7310719a2be22e45",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Ubuntu Software Engineer",
@@ -902,9 +921,9 @@
     "rust"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -922,7 +941,7 @@
    "id": "6caffa67411ed0e3",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer - App Stores",
@@ -936,9 +955,9 @@
     "golang"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -955,7 +974,7 @@
    "id": "4727884cced45711",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Alliances Field Engineer",
@@ -971,9 +990,9 @@
     "cassandra"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -981,12 +1000,12 @@
    "salary_lpa": null,
    "match_score": 25,
    "match_hits": [
-    "postgresql",
     "kubernetes",
+    "postgresql",
     "mongodb",
     "python",
-    "kafka",
     "spark",
+    "kafka",
     "edge",
     "aws"
    ],
@@ -996,14 +1015,14 @@
    "id": "37cb7a5898f98ab3",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Staff Software Engineer, Customer Administration",
    "location": "Remote - India",
    "url": "https://www.coinbase.com/careers/positions/8054153",
    "posted_at": "2026-11-17T18:31:48-05:00",
-   "description": "div class= content-intro p Ready to do the most impactful work of your career? span a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a /span is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions /p /div p class= mb-2 whitespace-pre-wrap nbsp; /p p class= mb-2 whitespace-pre-wrap strong Staff Software Engineer, Customer Administration /strong /p p class= mb-2 whitespace-pre-wrap The Customer Administration Engineering (CAE) team is a core pillar of Coinbase&#39;s Enterprise Applications and Architecture (EAA) org, responsible for building and operating the secure, foundational platforms that power customer data operations across Coinbase. Our flagship product, Control Center, is Coinbase&#39;s secure system of action for internal specialists across CX, Compliance, Legal, Global Investigations, Trust and Risk, and dozens of other teams. It serves approximately 7,000 internal users via its UI and powers a growing ecosystem of internal tools and AI automation via its backend APIs and MCP. We are at an exciting inflection point: evolving Control Center from a human-specialist UI into a modular, AI-agent-ready operations platform. As a Staff Software Engineer, you will be a technical anchor for the CAE team, driving architectural decisions, mentoring engineers, and leading the delivery of high-impact, cross-cutting platform capabilities. /p p class= mb-2 whitespace-pre-wrap strong What You&#39;ll Do /strong /p ul li Architect and deliver foundational platform capabilities including MCP tool registries, AI orchestration layers, risk-based access automation, and the away-team contribution model that enables product groups across Coinbase to build on the platform safely and at speed /li li Drive the evolution of Control Center into an AI-agent-ready, headless operations platform, designing and implementing MCP procedure constructs, agentic guardrails, HITL orchestration, and evaluation frameworks that enable both human and autonomous AI agents to execute sensitive customer operations securely /li li Partner with the Engineering Manager and Product counterparts to define architectural roadmaps, author TDDs, lead design reviews, decompose complex initiatives into deliverable milestones, and raise the engineering quality bar through code review and mentorship /li li Build and maintain highly reliable, secure, distributed backend services, owning SLO definitions, observability instrumentation, incident response, and operational readiness for Tier-1 platform systems /li li Collaborate across EAA engineering teams, Product Engineering, and Security Engineering to deliver cross-functional outcomes and drive shared platform primitives that eliminate duplicated infrastructure across the portfolio /li /ul h4 class= _9k2iva0 p8i6j0c _1ibi0s314 heading4 _9k2iva1 Required Skills and Experience /h4 ul li 8+ years of hands-on software engineering experience, with a demonstrated track record of architecting and delivering large-scale, high-traffic distributed systems in production, including deep proficiency in backend service design, API development (gRPC, MCP, GraphQL), and scalable microservices architectures /li li Proven ability to independently lead ambiguous, high-impact technical initiatives from whiteboard to production, writing high-quality, well-tested code and setting the standard for others across complex, multi-team problem spaces /li li Strong experience with cloud-native infrastructure and the modern backend stack: AWS, Kubernetes, Terraform, BuildKite/CircleCI, event-driven architectures (Kafka, MQ), distributed caching (Redis/Memcached), and proficiency in SQL and/or NoSQL databases /li li Track record of building secure, compliant internal tools or platforms, with deep appreciation for security controls, access management, audit logging, data governance, and engineering rigor in a regulated financial services environment /li li Experience building or integrating with agentic AI systems, including MCP servers, LLM orchestration layers, RAG pipelines, HITL workflows, or evaluation and guardrail frameworks for production agentic workloads /li li Proficiency in Go (Golang) as a primary backend language, with willingness to work across Python where applicable in the evolving AI stack /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. div class= tk0j8o1 _1ibi0s31a _1ibi0s3en nbsp; /div /li /ul div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b99,424,500 /span span class= divider mdash; /span span \u20b99,424,500 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; fon",
+   "description": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p class= mb-2 whitespace-pre-wrap nbsp; /p p class= mb-2 whitespace-pre-wrap strong Staff Software Engineer, Customer Administration /strong /p p class= mb-2 whitespace-pre-wrap The Customer Administration Engineering (CAE) team is a core pillar of Coinbase&#39;s Enterprise Applications and Architecture (EAA) org, responsible for building and operating the secure, foundational platforms that power customer data operations across Coinbase. Our flagship product, Control Center, is Coinbase&#39;s secure system of action for internal specialists across CX, Compliance, Legal, Global Investigations, Trust and Risk, and dozens of other teams. It serves approximately 7,000 internal users via its UI and powers a growing ecosystem of internal tools and AI automation via its backend APIs and MCP. We are at an exciting inflection point: evolving Control Center from a human-specialist UI into a modular, AI-agent-ready operations platform. As a Staff Software Engineer, you will be a technical anchor for the CAE team, driving architectural decisions, mentoring engineers, and leading the delivery of high-impact, cross-cutting platform capabilities. /p p class= mb-2 whitespace-pre-wrap strong What You&#39;ll Do /strong /p ul li Architect and deliver foundational platform capabilities including MCP tool registries, AI orchestration layers, risk-based access automation, and the away-team contribution model that enables product groups across Coinbase to build on the platform safely and at speed /li li Drive the evolution of Control Center into an AI-agent-ready, headless operations platform, designing and implementing MCP procedure constructs, agentic guardrails, HITL orchestration, and evaluation frameworks that enable both human and autonomous AI agents to execute sensitive customer operations securely /li li Partner with the Engineering Manager and Product counterparts to define architectural roadmaps, author TDDs, lead design reviews, decompose complex initiatives into deliverable milestones, and raise the engineering quality bar through code review and mentorship /li li Build and maintain highly reliable, secure, distributed backend services, owning SLO definitions, observability instrumentation, incident response, and operational readiness for Tier-1 platform systems /li li Collaborate across EAA engineering teams, Product Engineering, and Security Engineering to deliver cross-functional outcomes and drive shared platform primitives that eliminate duplicated infrastructure across the portfolio /li /ul h4 class= _9k2iva0 p8i6j0c _1ibi0s314 heading4 _9k2iva1 Required Skills and Experience /h4 ul li 8+ years of hands-on software engineering experience, with a demonstrated track record of architecting and delivering large-scale, high-traffic distributed systems in production, including deep proficiency in backend service design, API development (gRPC, MCP, GraphQL), and scalable microservices architectures /li li Proven ability to independently lead ambiguous, high-impact technical initiatives from whiteboard to production, writing high-quality, well-tested code and setting the standard for others across complex, multi-team problem spaces /li li Strong experience with cloud-native infrastructure and the modern backend stack: AWS, Kubernetes, Terraform, BuildKite/CircleCI, event-driven architectures (Kafka, MQ), distributed caching (Redis/Memcached), and proficiency in SQL and/or NoSQL databases /li li Track record of building secure, compliant internal tools or platforms, with deep appreciation for security controls, access management, audit logging, data governance, and engineering rigor in a regulated financial services environment /li li Experience building or integrating with agentic AI systems, including MCP servers, LLM orchestration layers, RAG pipelines, HITL workflows, or evaluation and guardrail frameworks for production agentic workloads /li li Proficiency in Go (Golang) as a primary backend language, with willingness to work across Python where applicable in the evolving AI stack /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. div class= tk0j8o1 _1ibi0s31a _1ibi0s3en nbsp; /div /li /ul div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b99,424,500 /span span class= divider mdash; /span span \u20b99,424,500 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li ",
    "department": "Enterprise Applications",
    "veto": null,
    "skill_gaps": [
@@ -1014,7 +1033,7 @@
     "grpc"
    ],
    "flags": [],
-   "age_days": 15,
+   "age_days": 16,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 2,
@@ -1024,12 +1043,12 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "evaluation",
     "guardrails",
+    "evaluation",
     "python",
     "kafka",
-    "llm",
-    "rag"
+    "aws",
+    "llm"
    ],
    "company": "Coinbase",
    "company_tier": "global",
@@ -1037,14 +1056,14 @@
    "id": "96b5f8fab6f5c3a6",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Staff Software Engineer, Security Platform",
    "location": "Remote - India",
    "url": "https://www.coinbase.com/careers/positions/8167571",
    "posted_at": "2026-12-01T12:17:06-05:00",
-   "description": "div class= content-intro p Ready to do the most impactful work of your career? span a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a /span is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions /p /div p Coinbase stores a large amount of digital currency making us a top tier target on the internet. Security is core to our mission and has been a key competitive differentiator for us as we scale. Security Platform Engineering ( SPE ) team is building platform capabilities for a variety of security use cases critical for security, compliance and privacy at Coinbase. Some of the key functional areas we are developing capabilities for are secrets and key management, identity access and management, onchain security, policy and risk management, vulnerabilities management enabling our product, compliance, security and services teams to protect Coinbase and our customers. /p p strong What you\u2019ll do: nbsp; /strong /p ul li Architect and develop platform for security platform engineering org /li li Provide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps /li li Build new services to meet critical product and business needs using Golang / Java /li li Design scalable systems to solve novel problems with modern cloud technology and industry best practices. /li li Manage individual projects priorities, deadlines and deliverables with your technical expertise /li li Mentor and train other team members on design techniques and coding standards /li li Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. /li li Work with engineers, designers, product managers and senior leadership to turn our product and technical vision into a tangible roadmap every quarter. /li li Write high quality, well tested code to meet the needs of your customers. Debugging extremely difficult technical problems, and making systems and products both work better and are easier to deploy, own, operate and diagnose. /li li Review all feature designs within your product area and across the company for cross-cutting projects. Be an owner of the security, safety, scale, operational integrity, and architectural clarity of these designs. /li /ul p strong Required Skills and Experience: /strong /p ul li You have at least 8+ years of experience in software engineering /li li You\u2019ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. /li li You write high quality, well tested code to meet the needs of your customers. /li li You\u2019re passionate about building an open financial system that brings the world together. /li li You possess strong technical skills for system design and coding /li li Excellent written and verbal communication skills, and a bias toward open, transparent cultural practices. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li /ul p em Position ID: nbsp; /em P78176 /p p em #LI-Remote /em /p div id= fortidlp-input-element-parent /div div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b99,424,500 /span span class= divider mdash; /span span \u20b99,424,500 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong US Applicants: /strong View a href= https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf Employee Rights /a , a href= https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf Know Your Rights /a , and a href= https://static-assets.coinbase.com/e-verify.pdf E-Verify /a Notice of Participation. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Accommodations: /strong If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. nbsp;Need screen reading technology? a href= https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn Click here /a to dow",
+   "description": "div class= content-intro p Ready to do the most impactful work of your career? a href= https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain amp;utm_source=coinbase target= _blank Coinbase /a is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. /p div id= fortidlp-input-element-parent /div /div p Coinbase stores a large amount of digital currency making us a top tier target on the internet. Security is core to our mission and has been a key competitive differentiator for us as we scale. Security Platform Engineering ( SPE ) team is building platform capabilities for a variety of security use cases critical for security, compliance and privacy at Coinbase. Some of the key functional areas we are developing capabilities for are secrets and key management, identity access and management, onchain security, policy and risk management, vulnerabilities management enabling our product, compliance, security and services teams to protect Coinbase and our customers. /p p strong What you\u2019ll do: nbsp; /strong /p ul li Architect and develop platform for security platform engineering org /li li Provide technical structure to teams and work closely with management and stakeholders to define strategic roadmaps /li li Build new services to meet critical product and business needs using Golang / Java /li li Design scalable systems to solve novel problems with modern cloud technology and industry best practices. /li li Manage individual projects priorities, deadlines and deliverables with your technical expertise /li li Mentor and train other team members on design techniques and coding standards /li li Articulate a long term vision for maintaining and scaling our backend systems and the teams running them. /li li Work with engineers, designers, product managers and senior leadership to turn our product and technical vision into a tangible roadmap every quarter. /li li Write high quality, well tested code to meet the needs of your customers. Debugging extremely difficult technical problems, and making systems and products both work better and are easier to deploy, own, operate and diagnose. /li li Review all feature designs within your product area and across the company for cross-cutting projects. Be an owner of the security, safety, scale, operational integrity, and architectural clarity of these designs. /li /ul p strong Required Skills and Experience: /strong /p ul li You have at least 8+ years of experience in software engineering /li li You\u2019ve designed, built, scaled and maintained production services, and know how to compose a service oriented architecture. /li li You write high quality, well tested code to meet the needs of your customers. /li li You\u2019re passionate about building an open financial system that brings the world together. /li li You possess strong technical skills for system design and coding /li li Excellent written and verbal communication skills, and a bias toward open, transparent cultural practices. /li li Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. /li /ul p em Position ID: nbsp; /em P78176 /p p em #LI-Remote /em /p div id= fortidlp-input-element-parent /div div class= content-pay-transparency div class= pay-input div class= description p strong Pay Transparency Notice: /strong The target annual strong base /strong salary for this position can range as detailed below. Total compensation may strong /strong also include equity and bonus eligibility and benefits (including medical, dental, and vision). /p div id= fortidlp-input-element-parent /div /div div class= title Annual base salary range (excluding equity and bonus): /div div class= pay-range span \u20b99,424,500 /span span class= divider mdash; /span span \u20b99,424,500 INR /span /div /div /div div class= content-conclusion ul li style= font-style: italic; font-size: 8pt; strong em Application Limit: /em /strong Candidates may submit a maximum of 3 applications within a 6-month period. /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Equal Opportunity Employer: /strong Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong US Applicants: /strong View a href= https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf Employee Rights /a , a href= https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf Know Your Rights /a , and a href= https://static-assets.coinbase.com/e-verify.pdf E-Verify /a Notice of Participation. /em /span /li li style= font-style: italic; font-size: 8pt; span style= font-size: 8pt; em strong Accommodations: /strong If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. nbsp;Need screen reading technology? a href= https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmlj",
    "department": "Security & Privacy",
    "veto": null,
    "skill_gaps": [
@@ -1052,7 +1071,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 1,
+   "age_days": 2,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 2,
@@ -1068,7 +1087,7 @@
    "id": "4a3092df3189ad5c",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Embedded Linux Senior Software Engineer - Optimisation",
@@ -1080,7 +1099,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 10,
+   "age_days": 11,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 2,
@@ -1099,7 +1118,7 @@
    "id": "8c5234f46a324b14",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Cloud Solutions Architect - Alliances",
@@ -1115,9 +1134,9 @@
     "cassandra"
    ],
    "flags": [
-    "posted 119 days ago"
+    "posted 120 days ago"
    ],
-   "age_days": 119,
+   "age_days": 120,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 2,
@@ -1125,12 +1144,12 @@
    "salary_lpa": null,
    "match_score": 25,
    "match_hits": [
-    "postgresql",
     "kubernetes",
+    "postgresql",
     "mongodb",
     "python",
-    "kafka",
     "spark",
+    "kafka",
     "edge",
     "aws"
    ],
@@ -1140,7 +1159,35 @@
    "id": "ae88c5d854f51f22",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
+  },
+  {
+   "title": "AL/ML Engineer",
+   "location": "Noida",
+   "url": "https://appinventiv.com/career/",
+   "posted_at": null,
+   "description": "",
+   "department": "",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": null,
+   "location_tier": 1,
+   "location_label": "Noida",
+   "experience_bucket": 1,
+   "experience_note": "Years not stated",
+   "salary_lpa": null,
+   "match_score": 35,
+   "match_hits": [
+    "ml engineer"
+   ],
+   "company": "Appinventiv",
+   "company_tier": "noida",
+   "portal": "custom",
+   "id": "5bc1077b31b7cfc3",
+   "first_seen": "2026-09-07T09:50:21.309043+00:00",
+   "is_new": false,
+   "days_listed": 87
   },
   {
    "title": "Research Engineer",
@@ -1152,7 +1199,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 12,
+   "age_days": 13,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 0,
@@ -1173,7 +1220,44 @@
    "id": "6dad380211ba1896",
    "first_seen": "2026-11-21T11:29:47.445560+00:00",
    "is_new": false,
-   "days_listed": 11
+   "days_listed": 12
+  },
+  {
+   "title": "Threat Research Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
+   "posted_at": "2026-12-03T06:36:18-05:00",
+   "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div div id= message-list_1790846969.120739 div div div div div div div div div div div An overview of this role /div div br As an Threat Research Engineer at GitLab, you&#39;ll research emerging security threats and turn your findings into protection for GitLab customers. You&#39;ll investigate new attack surfaces, including AI coding agents, agent plugins, and package ecosystems, and build systems that help detect threats and improve vulnerability advisories. br This is a full-stack role: you&#39;ll take an idea from the first research question to a working proof of concept, deploy it, and analyze the results yourself. Artificial intelligence (AI) is central to how we work. You&#39;ll use AI tools daily and build agentic workflows for research, analysis, and detection. br br What you&#39;ll do /div ul li Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems. /li li Find and responsibly disclose vulnerabilities in open source projects and developer tools. /li li Analyze software supply chain incidents and events. /li li Build AI-powered workflows and agents that automate research, analysis, and detection. /li li Build and maintain the cloud-based systems behind our detection and advisory work. /li li Improve the quality and coverage of our vulnerability and malware advisories. /li li Write up your findings as blog posts and present them at conferences. /li li span data-sheets-root= 1 Take part in on-call or operational support where your team\u2019s ownership model requires it. /span /li /ul div What you&#39;ll bring /div ul li Hands-on security experience in research, malware analysis, penetration testing, or security tooling, with an understanding of package ecosystems and software supply chain attacks. /li li Both a developer mindset and an adversarial mindset: you can build systems and think about how to break them. /li li Demonstrated experience using AI in real work, such as building with large language model (LLM) application programming interfaces (APIs) or agent frameworks like LangChain, LangGraph, or agent software development kits (SDKs). /li li Strong programming skills in Go or Python, with good software engineering practices, including testing, code review, continuous integration and continuous delivery (CI/CD), and writing maintainable code. /li li Experience deploying and running production services on a public cloud. /li li The ability to map attack vectors, explain trade-offs, and use data to move experiments forward, balancing quality, speed, and customer outcomes. /li li Clear writing for engineers and a general audience, and keeping up with security and AI industry trends. /li li Helpful, but not required: Google Cloud Platform (GCP); Common Vulnerabilities and Exposures (CVE) entries or published findings; research on AI agents, LLM applications, or Model Context Protocol (MCP) servers; blogs, talks, or open source security tools; Terraform or OpenTofu; databases or data pipelines at scale; reverse engineering. /li li You don&#39;t need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough. /li /ul div About the team br We&#39;re the Threat Research group. We maintain the GitLab Advisory Database, which powers GitLab&#39;s dependency scanning, and publish our findings on the Security Labs blog. br Our work includes research on the Shai-Hulud npm worm and a critical remote code execution (RCE) vulnerability in Serena, a popular MCP coding agent. /div /div /div /div /div /div /div /div /div /div /div /div div div id= message-list_1791138600000.D0C5GUG3LB0 /div /div div class= content-conclusion h4 strong How GitLab Supports Full-Time Employees /strong /h4 ul li a href= https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ Benefits to support your health, finances, and well-being /a /li li a href= https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto Flexible Paid Time Off nbsp; /a /li li a href= https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/ Team Member Resource Groups /a /li li a href= https://handbook.gitlab.com/handbook/total-rewards/stock-options/ Equity Compensation amp; Employee Stock Purchase Plan /a /li li a href= https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/ Growth and Development Fund /a /li li a href= https://about.gitlab.com/hand",
+   "department": "Sec Engineering",
+   "veto": null,
+   "skill_gaps": [
+    "go",
+    "terraform",
+    "gcp"
+   ],
+   "flags": [],
+   "age_days": 0,
+   "location_tier": 4,
+   "location_label": "Bangalore",
+   "experience_bucket": 1,
+   "experience_note": "Years not stated",
+   "salary_lpa": null,
+   "match_score": 47,
+   "match_hits": [
+    "research engineer",
+    "langgraph",
+    "langchain",
+    "python",
+    "ci/cd",
+    "llm"
+   ],
+   "company": "GitLab",
+   "company_tier": "global",
+   "portal": "greenhouse",
+   "id": "231985c5bc357943",
+   "first_seen": "2026-12-04T04:38:16.556808+00:00",
+   "is_new": true,
+   "days_listed": 0
   },
   {
    "title": "Data Scientist III (Team- Valmo)",
@@ -1185,9 +1269,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 447 days ago"
+    "posted 448 days ago"
    ],
-   "age_days": 447,
+   "age_days": 448,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1206,7 +1290,7 @@
    "id": "f2d993091a5cccd2",
    "first_seen": "2026-10-13T10:50:06.367836+00:00",
    "is_new": false,
-   "days_listed": 50
+   "days_listed": 51
   },
   {
    "title": "Intermediate Backend Engineer , Security Factory",
@@ -1222,7 +1306,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 26,
+   "age_days": 27,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1242,13 +1326,13 @@
    "id": "e7355789b82f50ed",
    "first_seen": "2026-11-05T11:16:13.474389+00:00",
    "is_new": false,
-   "days_listed": 27
+   "days_listed": 28
   },
   {
    "title": "Intermediate Backend Engineer, India",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8775507002",
-   "posted_at": "2026-11-06T15:25:07-05:00",
+   "posted_at": "2026-12-03T16:42:06-05:00",
    "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h2 strong About the role /strong /h2 p As an Intermediate Backend Engineer, you will take backend features and improvements from clarifying the problem through shipping them and following up in production. You will work within a product area, partnering with Product Management, Frontend, Infrastructure, and Security to deliver predictably and contribute to the quality, security, performance, and maintainability of shared backend code and services. You will be trusted to work with minimal guidance, to know when to seek help, and to communicate clearly in a remote, asynchronous environment \u2014 with other tenured engineers alongside you to review your work, think through hard problems with you, and help you grow. /p h2 strong Why you\u2019ll love this role /strong /h2 ul li strong Ownership: /strong You&#39;ll take features from requirements through delivery and follow-up; your code will run on a platform used by millions of users. /li li strong Learning and Growth : /strong You\u2019ll work alongside your engineering team, who treat code review and design review as a learning loop rather than a gate \u2014 one of the fastest ways to grow your engineering judgment. /li li strong Innovative Culture: /strong You\u2019ll use AI as a genuine part of daily engineering work, developing the judgment to know when to trust it and when not to. /li li strong Autonomy: /strong You\u2019ll thrive in our remote-first, asynchronous organization, where clear written communication and self-direction are the pillars of success. /li li strong User-Centric Collaboration: /strong You\u2019ll partner closely with PMs and designers to shape requirements, so you understand why you\u2019re building something, not just what. /li /ul h2 strong What you\u2019ll do /strong /h2 ul li strong Own and Ship Features: /strong Design, implement, test, and ship backend features and improvements with minimal guidance, working in Ruby/Rails, Go, or any other modern languages. /li li strong Build for Production: /strong Write maintainable, secure, observable, and performant code. Design and maintain APIs, background jobs, integrations, and bounded service functionality, and work with data models, migrations, indexes, and query behavior. /li li strong Test and Review: /strong Add and improve automated coverage \u2014 unit, integration, contract, and end-to-end where appropriate \u2014 and review others\u2019 code for correctness, maintainability, security, performance, and operational risk. /li li strong Operate What You Build: /strong Investigate build, test, deployment, and runtime failures at the feature boundary, identify technical debt and propose practical improvements, and take part in on-call or operational support where your team\u2019s ownership model requires it. /li li strong Leverage AI: /strong Use AI productively in daily work, validate what it produces, and understand where its limitations matter. /li li span data-sheets-root= 1 strong On Call Support: /strong Take part in on-call or operational support where your team\u2019s ownership model requires it. /span /li /ul h2 strong What you\u2019ll bring /strong /h2 ul li strong Backend Fundamentals: /strong Professional experience building and shipping production backend applications, with strong programming, API, database, testing, debugging, and performance fundamentals. /li li strong Adaptability: /strong Experience with Ruby/Rails, Go, or any other modern backend language. We value the ability to learn and adapt over mastery of a single language. /li li strong Feature Ownership: /strong The ability to take a feature from clarification through delivery and follow-up, working independently while seeking input at the right time. /li li strong Practical Judgment: /strong Sound instincts about security, reliability, performance, maintainability, and operational risk, plus an understanding of modular backend boundaries and the consequences of coupling. /li li strong Clear Communication: /strong Strong written communication and effective collaboration in a remote, asynchronous environment. /li li strong AI Fluency: /strong Practical experience with AI coding tools, including the ability to review and correct what they generate. /li /ul h2 strong Helpful experience /strong /h2 ul li Production Go services, APIs, concurrency, profiling, or gRPC. /li li Docker, Kubernetes, Helm, CI/CD, or cloud deployment. /li li Rust, particularly for systems, security, performance, or platform work. /li li PostgreSQL, schema evolution, caching, queues, messaging, or event-driven workflows. /li li Observability using m",
    "department": "Engineering",
    "veto": null,
@@ -1259,7 +1343,7 @@
     "grpc"
    ],
    "flags": [],
-   "age_days": 26,
+   "age_days": 0,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1268,8 +1352,8 @@
    "match_score": 36,
    "match_hits": [
     "backend engineer",
-    "postgresql",
     "kubernetes",
+    "postgresql",
     "autonomy",
     "docker",
     "ci/cd"
@@ -1280,7 +1364,7 @@
    "id": "c82729b762e9099f",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Data Scientist III",
@@ -1292,9 +1376,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 1118 days ago"
+    "posted 1120 days ago"
    ],
-   "age_days": 1118,
+   "age_days": 1120,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1310,7 +1394,7 @@
    "id": "59e8dcd0b3f7e4e6",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Senior Support Engineer",
@@ -1326,7 +1410,7 @@
     "salesforce"
    ],
    "flags": [],
-   "age_days": 8,
+   "age_days": 9,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1336,8 +1420,8 @@
    "match_hits": [
     "kubernetes",
     "evaluation",
-    "python",
     "docker",
+    "python",
     "edge",
     "aws"
    ],
@@ -1347,7 +1431,7 @@
    "id": "d8dd6094548c522b",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer, Backend",
@@ -1359,9 +1443,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 3079 days ago"
+    "posted 3080 days ago"
    ],
-   "age_days": 3079,
+   "age_days": 3080,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 1,
@@ -1377,7 +1461,41 @@
    "id": "5fad81823b936e45",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
+  },
+  {
+   "title": "Junior Analyst, Risk Management",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750978005",
+   "posted_at": "2026-12-03T01:16:14-05:00",
+   "description": "div class= content-intro p Razorpay is one of India\u2019s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we\u2019ve since grown into a fintech powerhouse driving India\u2019s digital payment revolution. /p p Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow. /p p From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech /p p Across India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that\u2019s redefining how money moves across Asia. /p p Today, that ecosystem supports everyone from early-stage startups to some of India\u2019s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently. /p p Our scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like Airbnb, Facebook, WhatsApp, Airtel, CRED, BookmyShow, Zomato, Swiggy, Lenskart, Mirae Asset Capital markets, Indian Oil, National Pension Scheme - and over 100 of India\u2019s unicorns. With strong roots in India and growing operations in Southeast Asia, we are shaping the next chapter of financial technology across the region. /p p We are backed by global investors including GIC, Peak XV Partners (formerly Sequoia Capital India amp; SEA), Tiger Global, Ribbit Capital, Matrix Partners, MasterCard, and Salesforce Ventures, having raised over $740 million to date. Strategic acquisitions - including Ezetap (POS and offline payments), Curlec (Malaysia expansion), BillMe (digital invoicing), and POP (rewards-first UPI) - along with earlier moves in fraud prevention, payroll, and lending, have further strengthened our platform and widened our footprint across Asia. /p p But what truly sets Razorpay apart is our culture. At Razorpay, ownership is our oxygen - you own what you build, with no micromanagement or red tape, just the runway to make your ideas fly. Learning is a lifestyle - if you\u2019re curious, you\u2019ll feel at home here. People gt; Pedigree - we hire for attitude, hustle, and hunger more than degrees. Transparency thrives over titles - this is where interns question CXOs and CXOs say \u201cthank you.\u201d Guided by our values of Customer First, Autonomy amp; Ownership, Agility with Integrity, Transparency, Challenging the status quo and a strong belief that Razorpay grows with Razors, nbsp; you\u2019ll be part of a 3000+ strong team building not just products, but the financial infrastructure of the future. /p /div p strong The Role: nbsp; /strong /p p The role will involve establishing and nurturing relationships with channel partners to promote and sell our products or services. You will play a critical role in expanding our business through strategic partnerships and ensuring the successful onboarding of new partners. nbsp; /p p strong Job Summary nbsp; /strong /p p This role requires strong knowledge and experience in Sanctions, AML (Anti-Money Laundering), and Financial Crimes. The position will focus on Customer Due Diligence (CDD), website assessment, risk assessment associated with merchant onboarding, and Transaction Monitoring, covering all aspects of business model validation and compliance. nbsp; /p p strong Roles and Responsibilities nbsp; /strong /p ul li Conduct onboarding and ongoing customer due diligence. nbsp; /li li Conduct and perform quality control relative to a variety of investigation types, including suspicious activity, sanctions, and enhanced due diligence (EDD). nbsp; /li li Manage daily escalation queues, handling complex or exception cases from business and operations teams. nbsp; /li li Participate in process improvement, identifying and implementing best practices in effective and innovative ways. nbsp; /li li Serve as a Subject Matter Expert (SME) with comprehensive knowledge about AML policies, fraud control, risk categorization policies, monitoring, evaluation, review, and associated reporting. nbsp; /li li Demonstrate excellent knowledge of reporting procedures and record-keeping guidelines. nbsp; /li li Maintain the ability to communicate clearly and precisely to the point with stakeholders. \u25cf Should be familiar with essential screening tools, including Dow Jones and LexisNexis. nbsp; /li /ul p strong Qualifications Required nbsp; /strong /p ul li Knowledge about a customer support application or CRM, such as Freshdesk. \u25cb Familiarity with Stages/levels of chargebacks, penalty involved at the arbitration stage, technical chargebacks, Visa/Mastercard guidelines (in brief), and reason codes in relation to fraud chargebacks. nbsp; /li li Communication Skills: Exceptional verbal and written communication. \u25cb Listening Skills: Ability to understand, anticipate, and resolve queries arising from various stakeholders. /li li Attention to Detail and Accuracy: Excellent organizational and multitasking skills, with the ability to identify anomalies or suspicious behaviors. /li li Friendly and pleasant demeanor over the phone and email. /li li Bachelor&#39;s Degree. nbsp; /li /ul p strong Location: Bangalore /strong /p div class= content-conclusion div class= gmail_default span style= font-family: arial, helvetica, sans-serif; font-size: 12pt; span id= m_2989597180337834284gmail-m_4972969247898306296gmail-docs-internal-guid-3a65a3c2-7fff-88ff-9e94-8ab11a050d04 Razorpay b",
+   "department": "Risk Management",
+   "veto": null,
+   "skill_gaps": [
+    "salesforce"
+   ],
+   "flags": [
+    "vague culture language"
+   ],
+   "age_days": 0,
+   "location_tier": 4,
+   "location_label": "Bengaluru",
+   "experience_bucket": 1,
+   "experience_note": "Years not stated",
+   "salary_lpa": null,
+   "match_score": 22,
+   "match_hits": [
+    "evaluation",
+    "real-time",
+    "autonomy"
+   ],
+   "company": "Razorpay",
+   "company_tier": "india",
+   "portal": "greenhouse",
+   "id": "7ab68c657564e7f1",
+   "first_seen": "2026-12-04T04:38:16.556808+00:00",
+   "is_new": true,
+   "days_listed": 0
   },
   {
    "title": "Software Engineer, Delivery : Release",
@@ -1392,7 +1510,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 26,
+   "age_days": 27,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1408,7 +1526,7 @@
    "id": "7722ce0b0fb0d740",
    "first_seen": "2026-10-28T09:53:17.948421+00:00",
    "is_new": false,
-   "days_listed": 35
+   "days_listed": 36
   },
   {
    "title": "Forward-Deployed AI Engineer",
@@ -1420,7 +1538,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 29,
+   "age_days": 30,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1431,8 +1549,8 @@
     "multi-agent",
     "ai engineer",
     "embeddings",
-    "evaluation",
     "guardrails",
+    "evaluation",
     "python",
     "vector",
     "llm"
@@ -1443,7 +1561,7 @@
    "id": "4bc261e756fa0fc6",
    "first_seen": "2026-09-25T08:59:06.248875+00:00",
    "is_new": false,
-   "days_listed": 68
+   "days_listed": 69
   },
   {
    "title": "Lead Gen-AI Engineer",
@@ -1455,9 +1573,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 63 days ago"
+    "posted 64 days ago"
    ],
-   "age_days": 63,
+   "age_days": 64,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1478,7 +1596,7 @@
    "id": "cc9cd6cb8715e76b",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Field Chief Technology Officer (Field CTO)",
@@ -1493,7 +1611,7 @@
     "ray"
    ],
    "flags": [],
-   "age_days": 18,
+   "age_days": 19,
    "location_tier": 4,
    "location_label": "Bengaluru / Remote",
    "experience_bucket": 2,
@@ -1502,8 +1620,8 @@
    "match_score": 46,
    "match_hits": [
     "hugging face",
-    "kubernetes",
     "tensorflow",
+    "kubernetes",
     "inference",
     "pytorch",
     "vector",
@@ -1516,7 +1634,7 @@
    "id": "e73ffdf1e4f2f9f8",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Staff Software Engineer - Infrastructure",
@@ -1532,7 +1650,7 @@
     "clickhouse"
    ],
    "flags": [],
-   "age_days": 40,
+   "age_days": 41,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1542,8 +1660,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "evaluation",
     "guardrails",
+    "evaluation",
     "ci/cd",
     "edge",
     "aws"
@@ -1554,7 +1672,39 @@
    "id": "f538d87d72170116",
    "first_seen": "2026-10-08T10:47:21.919462+00:00",
    "is_new": false,
-   "days_listed": 55
+   "days_listed": 56
+  },
+  {
+   "title": "Senior Python Engineer - GenAI (Remote, India)",
+   "location": "India",
+   "url": "https://job-boards.greenhouse.io/nearform/jobs/5927523003",
+   "posted_at": "2026-12-03T05:47:20-05:00",
+   "description": "p strong Senior Python Software /strong strong Engineer with GenAI nbsp; /strong strong experience (Perm, India, Remote) /strong /p p em This is a permanent full time remote opportunity for those based in India who can join within 30 days. /em /p p nbsp; /p p strong About Nearform br /strong /p p Nearform is an independent team of data amp; AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious enterprises to deliver enduring impact. /p p Our deep expertise in solving the world\u2019s most complex digital problems, along with our collaborative, people-first approach, enables enterprises to build breakthrough products and modernise legacy systems by unleashing the power of AI. /p p Today, our team of 500 experts in 20+ countries is trusted by leading enterprises including Lululemon, Puma, Sun Life, Starbucks, Travelex, Virgin Media 02, and Walmart. nbsp; nbsp; /p p As part of our Engineering function, you will work closely with clients to translate complex business requirements into innovative digital products. br Whether you are a Senior Engineer, Tech Lead, or DevOps Engineer, you will collaborate with distributed teams, leveraging cutting-edge technologies to build secure, high-performance applications. Our Nearform engineers are known for building high quality, scalable solutions that solve real world problems. /p p nbsp; /p p strong About the Senior Python Engineer role /strong /p p As a Senior Engineer at Nearform your main task will be designing amp; building applications using Python. However as you\u2019ll likely work on a variety of projects your responsibilities may also include: /p ul li Supporting component design, development and maintenance and taking responsibility for personal technical quality standards within the project team. /li li Assisting with defining structured practices, especially in source code management, building and deployment. /li li Designing and implementing data storage solutions. /li li Optimising performance in applications for maximum speed and scalability. /li li Getting feedback from users and clients, and building solutions for them. nbsp; /li li Assisting with the analysis of client requirements. /li li Working with and supporting Technical Leaders in project execution and timely delivery. /li li Collaborating with client teams. /li /ul p strong What we are looking for in this person: /strong /p ul li Significant experience delivering at a Senior Engineer level. Our Seniors typically have at least 6 years\u2019 commercial experience. /li li Practical experience of delivering in an agile environment. /li li Practical experience and knowledge of developing real-world solutions. /li li Deep knowledge of the Python and React.JS language. /li li Deep understanding of Python frameworks, must include FastAPI and Pydantic. /li li Deep understanding of versioning control tools - e.g. Git. /li li Experience with GenAI in production /li li Testing experience and familiarity with testing tools at all levels, unit, integration and end to end testing. /li li Practical and real world experience working with databases and cloud environments. /li li Experience with automation, CI and CD. /li li Experience building software collaboratively using pull requests and code reviews /li li Excellent communication and collaboration skills. /li li Professional proficiency in English. /li /ul p nbsp; /p p strong Benefits amp; Perks: /strong /p ul li strong Annual Company Bonus - /strong nbsp;We all help Nearform to hit company goals so we all receive a share of the profits on an annual basis in line with company performance. nbsp; /li li strong Work Remotely and Flexibly - /strong We have a genuine dedication to work/life balance. Our flexible working culture allows you to work around what matters - school run, no problem! nbsp; /li li strong Paid Time Off Package - /strong We offer an annual leave of 21 days plus 12 days of National amp; public holidays. We also offer sick leave, marriage leave and many more. /li li strong Remote Working Allowance - /strong Every 2 years, you will have a budget of up to \u20ac1250 (equivalent in INR) to help you set up a comfortable and productive workspace in addition to your essential equipment provided by Nearform when you join. /li li strong Training and Development Allowance - /strong Nearform is committed to supporting and investing in employees\u2019 ongoing learning and professional development. You will be encouraged to pursue relevant learning opportunities that support your growth and the growth of others, subject to manager approval. /li li strong Healthcare - /strong It\u2019s important to always take care of your health, so we offer additional private healthcare here at Nearform. If you wish to learn more about the plan offered feel free to reach out to our team. /li /ul p nbsp; /p p strong Our Interview Process /strong /p ol li ol li strong Talent Call /strong (30 mins via Zoom) br An introductory conversation with a member of our Talent Team to learn more about your background, experience, and career goals. We&#39;ll also provide a high-level overview of Nearform and answer any questions you may have. This step helps us assess initial alignment. hr /li li strong Technical Assessment /strong (1 hour via Zoom) br A live coding challenge with one of our trained interviewers. You&#39;ll be asked to build a working solution to a problem via screen sharing, demonstrating your Python expertise, problem-solving ability, and coding best practices in a real-time environment. hr /li li strong Hiring Manager Interview /strong (45 mins via Zoom) br A conversation with a Hiring Manager focused on your approach to teamwork, client collaboration, and problem-solving in an enterprise development setting. We&#39;ll also share more details about Nearform and the potential",
+   "department": "Software Development",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": 0,
+   "location_tier": 4,
+   "location_label": "India",
+   "experience_bucket": 2,
+   "experience_note": "Senior title",
+   "salary_lpa": null,
+   "match_score": 43,
+   "match_hits": [
+    "python engineer",
+    "real-time",
+    "fastapi",
+    "react",
+    "edge"
+   ],
+   "company": "Formidable",
+   "company_tier": "global",
+   "portal": "greenhouse",
+   "id": "aafe1ceeb9e7354f",
+   "first_seen": "2026-12-04T04:38:16.556808+00:00",
+   "is_new": true,
+   "days_listed": 0
   },
   {
    "title": "Senior AI Specialist",
@@ -1566,7 +1716,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 8,
+   "age_days": 9,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1578,8 +1728,8 @@
     "fine-tuning",
     "typescript",
     "evaluation",
-    "python",
     "vector",
+    "python",
     "ci/cd",
     "llm"
    ],
@@ -1589,7 +1739,7 @@
    "id": "0c1c55ca41d9bb80",
    "first_seen": "2026-11-17T12:11:40.940561+00:00",
    "is_new": false,
-   "days_listed": 15
+   "days_listed": 16
   },
   {
    "title": "Sr. Backend Engineer",
@@ -1604,7 +1754,7 @@
     "terraform"
    ],
    "flags": [],
-   "age_days": 0,
+   "age_days": 1,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1613,9 +1763,9 @@
    "match_score": 42,
    "match_hits": [
     "backend engineer",
-    "typescript",
     "kubernetes",
     "guardrails",
+    "typescript",
     "telemetry",
     "python"
    ],
@@ -1624,8 +1774,8 @@
    "portal": "ashby",
    "id": "b6c10ce5dc0e4170",
    "first_seen": "2026-12-03T02:45:13.094855+00:00",
-   "is_new": true,
-   "days_listed": 0
+   "is_new": false,
+   "days_listed": 1
   },
   {
    "title": "Consulting Architect - Search",
@@ -1640,9 +1790,9 @@
     "gcp"
    ],
    "flags": [
-    "posted 62 days ago"
+    "posted 63 days ago"
    ],
-   "age_days": 62,
+   "age_days": 63,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1651,13 +1801,13 @@
    "match_score": 39,
    "match_hits": [
     "fine-tuning",
-    "kubernetes",
     "embeddings",
-    "python",
-    "vector",
+    "kubernetes",
     "docker",
-    "rag",
-    "aws"
+    "vector",
+    "python",
+    "aws",
+    "rag"
    ],
    "company": "Elastic",
    "company_tier": "global",
@@ -1665,7 +1815,7 @@
    "id": "d8dd6094548c522b",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Senior Data Engineer",
@@ -1681,9 +1831,9 @@
     "gcp"
    ],
    "flags": [
-    "posted 293 days ago"
+    "posted 294 days ago"
    ],
-   "age_days": 293,
+   "age_days": 294,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1703,35 +1853,7 @@
    "id": "e060dee28bc45c7f",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
-  },
-  {
-   "title": "Staff Data Scientist",
-   "location": "Bengaluru, in",
-   "url": "https://jobs.smartrecruiters.com/swiggy/postings/6000000001603325",
-   "posted_at": "2026-11-24T11:16:23.710000+00:00",
-   "description": "",
-   "department": "",
-   "veto": null,
-   "skill_gaps": [],
-   "flags": [],
-   "age_days": 8,
-   "location_tier": 4,
-   "location_label": "Bengaluru",
-   "experience_bucket": 2,
-   "experience_note": "Senior title",
-   "salary_lpa": null,
-   "match_score": 35,
-   "match_hits": [
-    "data scientist"
-   ],
-   "company": "Swiggy",
-   "company_tier": "india",
-   "portal": "smartrecruiters",
-   "id": "79a8cf596f58a895",
-   "first_seen": "2026-11-24T14:01:05.824074+00:00",
-   "is_new": false,
-   "days_listed": 8
+   "days_listed": 87
   },
   {
    "title": "Field Architect ",
@@ -1745,7 +1867,7 @@
     "databricks"
    ],
    "flags": [],
-   "age_days": 18,
+   "age_days": 19,
    "location_tier": 4,
    "location_label": "Bengaluru / Remote",
    "experience_bucket": 2,
@@ -1753,13 +1875,13 @@
    "salary_lpa": null,
    "match_score": 34,
    "match_hits": [
-    "kubernetes",
     "tensorflow",
+    "kubernetes",
     "evaluation",
     "inference",
     "pytorch",
-    "kafka",
     "spark",
+    "kafka",
     "edge"
    ],
    "company": "MinIO",
@@ -1768,13 +1890,13 @@
    "id": "706cbf44d771a761",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Staff Backend Engineer, India",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8775136002",
-   "posted_at": "2026-11-06T15:25:07-05:00",
+   "posted_at": "2026-12-03T16:42:36-05:00",
    "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h2 strong About the role /strong /h2 p As a Staff Backend Engineer, you will provide technical leadership across your team and adjacent teams, solving the highest-scope and most complex problems in your area. You will lead large, cross-cutting backend initiatives, drive our modular architecture strategy, and define the standards that let teams move faster without compromising quality, security, reliability, or operability. /p p This is a technical leadership role that combines deep backend expertise, systems judgment, product judgment, and influence across organizational boundaries. You will work with Product, Frontend, Infrastructure, Security, Data, Engineering Managers, and engineers across product groups, bringing subject matter expertise, and you will do it without relying on formal authority. /p h2 strong Why you\u2019ll love this role /strong /h2 ul li strong Leverage: /strong Your work multiplies across teams. The platforms, standards, and architectural decisions you lead determine how quickly everyone else can ship. /li li strong Genuinely Hard Problems: /strong You\u2019ll lead the modernization of a large monolith toward modular, reusable, appropriately independent systems \u2014 at the scale of a platform used by millions of users. /li li strong Influence Without Bureaucracy: /strong You\u2019ll shape technical direction across teams through clear written proposals and decision records, and partner with Product and Engineering leadership on platform roadmap and investment trade-offs. /li li strong Frontier AI Work: /strong You\u2019ll lead adoption of AI-assisted and agentic engineering workflows and define the review, quality, security, and privacy guardrails that make them safe to rely on. /li li strong Autonomy: /strong You\u2019ll thrive in our remote-first, asynchronous organization, where clear written communication and self-direction are the pillars of success. /li /ul h2 strong What you\u2019ll do /strong /h2 ul li strong Lead Cross-Cutting Initiatives: /strong Lead the technical design and delivery of large backend initiatives that span teams, and identify and remove systemic bottlenecks across product and infrastructure groups. /li li strong Own Architecture Strategy: /strong Drive modular backend, service, data, and platform architecture. Lead modernization of the monolith and legacy backends toward modular, reusable, and appropriately independently operated systems \u2014 while preventing fragmentation and service sprawl. /li li strong Set the Standards: /strong Define and improve standards for APIs, contracts, compatibility, schema evolution, testing, security, performance, observability, operability, and maintainability \u2014 plus the build, test, deploy, release, rollback, and production-readiness practices needed to operate modular features safely. /li li strong Establish Shared Patterns: /strong Create the patterns for dependency management, data ownership, eventing, failure isolation, service maturity, and operational documentation. Establish Go service patterns and Kubernetes operating practices where they matter to our production estate, and guide Rust adoption where it solves a real systems, security, performance, or supply-chain problem. /li li strong Own What You Build in Production: /strong Take part in on-call and incident response for the systems your teams own, act as a technical escalation point during complex incidents, and turn what you learn into architectural and operational improvements that prevent recurrence. /li li strong Influence and Partner: /strong Shape technical direction across teams without formal authority, and partner with Product and Engineering leadership on platform-level roadmap decisions and investment trade-offs. /li li strong Grow Engineers: /strong Mentor Senior and Intermediate engineers, shepherd technical debt reduction and reusable patterns that improve throughput, and raise the technical capability of the wider team. /li li strong Lead AI Adoption: /strong Lead team-level adoption of AI-assisted and agentic workflows, including the quality, security, privacy, and operational guardrails, and help engineers direct, validate, reject, and course-correct agent output. /li li strong On-Call Support: /strong Take part in on-call or operational support where your team&#39;s ownership model requires it. /li /ul h2 strong What you\u2019ll bring /strong /h2 ul li strong Cross-Team Technical Leadership: /strong A sustained record of technical leadership across more than one team or a broad product area. /li li strong Deep Architecture E",
    "department": "Engineering",
    "veto": null,
@@ -1783,7 +1905,7 @@
     "rust"
    ],
    "flags": [],
-   "age_days": 26,
+   "age_days": 0,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -1802,7 +1924,7 @@
    "id": "e96ab9eb11c4998d",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Software Engineer",
@@ -1816,7 +1938,7 @@
     "gcp"
    ],
    "flags": [],
-   "age_days": 29,
+   "age_days": 30,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1835,13 +1957,13 @@
    "id": "49a5db04d2e8c7d8",
    "first_seen": "2026-10-23T08:42:43.681732+00:00",
    "is_new": false,
-   "days_listed": 40
+   "days_listed": 41
   },
   {
    "title": "Senior Backend Engineer, India",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8716143002",
-   "posted_at": "2026-11-06T15:25:07-05:00",
+   "posted_at": "2026-12-03T16:42:23-05:00",
    "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h2 About the role /h2 p As a Senior Backend Engineer, you will design, implement, and evolve product capabilities while solving high-scope backend problems and influencing the technical and product direction of our teams. You will move beyond assigned work to actively improve the quality, reliability, and performance of our systems. You will work across product, frontend, infrastructure, data, and security boundaries, making sound architectural trade-offs, communicating complex ideas clearly in an asynchronous environment, and helping define the standards for a high-scale, global product. /p h2 Why you\u2019ll love this role /h2 ul li strong High Impact: /strong You aren&#39;t just shipping features; you are shaping the architecture of a global platform used by millions. /li li strong Technical Agency: /strong You will influence team objectives, technical direction, and long-range goals, helping us solve problems of high scope and complexity. /li li strong Innovative Culture: /strong You will get to experiment with and integrate agentic AI into production engineering workflows, moving beyond simple prompt engineering to build resilient, AI-assisted systems. /li li strong Autonomy: /strong You will thrive in our remote-first, asynchronous organization, where clear written communication and self-direction are the pillars of success. /li li strong User-Centric Collaboration: /strong You\u2019ll partner closely with PMs and designers to shape requirements, ensuring every technical decision delivers genuine value to our users. /li /ul h2 What you\u2019ll do /h2 ul li strong Drive Technical Direction: /strong Design and ship moderate to complex backend features with minimal guidance, making pragmatic choices between modular-monolith code, shared components, or independently operated services. /li li strong Raise the Bar: /strong Advocate for product quality, security, availability, and performance. You will define backend standards for style, maintainability, testing, APIs, and operational readiness. /li li strong Mentor amp; Lead: /strong Mentor associate and intermediate engineers, remove technical blockers, and improve team delivery practices through code and design reviews. /li li strong Operational Excellence: /strong Diagnose and prevent performance/reliability issues at scale. Participate in incident response and act as a technical owner where appropriate. /li li strong AI Integration: /strong Use AI in production engineering work to improve outcomes, evaluate its effectiveness, and coach others on responsible, high-judgment use. /li li span data-sheets-root= 1 strong On Call Support: /strong Take part in on-call or operational support where your team\u2019s ownership model requires it. /span /li /ul h2 What you\u2019ll bring /h2 ul li strong Deep Backend Expertise: /strong A strong command of backend architecture, APIs, data systems, and performance tuning in a complex product or service environment. /li li strong Adaptability: /strong Proficiency in modern backend languages and a deep understanding of systems programming. We value the ability to learn and adapt over mastery of a single language. /li li strong Architectural Judgment: /strong Experience designing or evolving modular backend boundaries, bounded contexts, and migration-safe architectures. /li li strong Influence: /strong Ability to lead through influence, technical judgment, and clear written communication, effectively bridging the gap between product needs and technical reality. /li li strong Agentic AI Expertise: /strong Proven experience building or operating agentic systems in production\u2014moving beyond prompt engineering to architecting loops, tool-use, and error-handling strategies that ensure reliability at scale. /li /ul h2 Helpful experience /h2 ul li Experience with high-throughput distributed systems, concurrency, or profiling. /li li Hands-on experience with containerized production operations (e.g., Kubernetes). /li li Deep database performance knowledge (e.g., PostgreSQL, ClickHouse, schema evolution, partitioning). /li li Background in large-scale modular monoliths or event-driven systems. /li li Public technical communication, open-source maintenance, or experience in developer-focused SaaS. /li /ul div class= content-conclusion h4 strong How GitLab Supports Full-Time Employees /strong /h4 ul li a href= https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ Benefits to support your health, finances, and well-being /a /li li a href= https://handbook.gitlab.com/h",
    "department": "Engineering",
    "veto": null,
@@ -1849,7 +1971,7 @@
     "clickhouse"
    ],
    "flags": [],
-   "age_days": 26,
+   "age_days": 0,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -1868,7 +1990,7 @@
    "id": "724d0e430d5eac9f",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   },
   {
    "title": "Staff Devops Engineer",
@@ -1884,9 +2006,9 @@
     "terraform"
    ],
    "flags": [
-    "posted 268 days ago"
+    "posted 269 days ago"
    ],
-   "age_days": 268,
+   "age_days": 269,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1896,8 +2018,8 @@
    "match_hits": [
     "kubernetes",
     "real-time",
-    "python",
     "docker",
+    "python",
     "ci/cd",
     "edge",
     "aws"
@@ -1908,7 +2030,7 @@
    "id": "48b4f9ba103b81a2",
    "first_seen": "2026-11-13T11:17:43.006964+00:00",
    "is_new": false,
-   "days_listed": 19
+   "days_listed": 20
   },
   {
    "title": "Staff Software Engineer, Security Platform: Authentication",
@@ -1923,7 +2045,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 21,
+   "age_days": 23,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -1940,7 +2062,7 @@
    "id": "8f968015b7704d36",
    "first_seen": "2026-11-11T11:16:45.458954+00:00",
    "is_new": false,
-   "days_listed": 21
+   "days_listed": 22
   },
   {
    "title": "Staff Software Engineer, Security Foundations",
@@ -1956,7 +2078,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 21,
+   "age_days": 22,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -1973,7 +2095,7 @@
    "id": "25450d4218963fa4",
    "first_seen": "2026-10-31T09:50:54.914956+00:00",
    "is_new": false,
-   "days_listed": 32
+   "days_listed": 33
   },
   {
    "title": "Senior Software Engineer, SSCS : Authentication",
@@ -1988,7 +2110,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 26,
+   "age_days": 27,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -2004,35 +2126,7 @@
    "id": "d383435b6c15aa76",
    "first_seen": "2026-10-16T08:21:27.059858+00:00",
    "is_new": false,
-   "days_listed": 47
-  },
-  {
-   "title": "Senior Software Engineer - Backend (Kirana Club)",
-   "location": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/1d628f96-a365-441f-967d-11e647d2f587",
-   "posted_at": "2026-11-27T11:50:56.816000+00:00",
-   "description": "About the Team We\u2019re a small engineering team, so scope is wide and ownership is real. You\u2019ll ship to production in your first week, and every week after that. Every engineering role here is back-end-leaning fullstack. Most of your time goes into services, data models and APIs, but you own your work all the way to the screen \u2014 and the screen should look like someone cared. If frontend hasn\u2019t been your main thing, that gap is far smaller than it used to be. What we can\u2019t teach is taste: the sense of what a good interface feels like, and the instinct to notice when something is confusing, slow or ugly before a user has to tell you. Everyone here writes code with LLMs \u2014 Claude Code, Codex, Cursor, whatever works, on the paid tier, and we don\u2019t count tokens. Producing code is cheap now, so what we hire for is judgment, verification, specification and taste. One hard rule: you own every line you ship, whether you typed it or not. \u201cThe model wrote it\u201d is not an explanation in code review, in a postmortem, or in a design discussion. About the Role Join us in building technology for the next generation of retail commerce. You will work on real-world product and platform problems, partnering closely with product, business, and operations teams.",
-   "department": "All teams",
-   "veto": null,
-   "skill_gaps": [],
-   "flags": [],
-   "age_days": 5,
-   "location_tier": 4,
-   "location_label": "Bangalore",
-   "experience_bucket": 2,
-   "experience_note": "Senior title",
-   "salary_lpa": null,
-   "match_score": 20,
-   "match_hits": [
-    "software engineer"
-   ],
-   "company": "Meesho",
-   "company_tier": "india",
-   "portal": "lever",
-   "id": "795d4b911a5ffd3c",
-   "first_seen": "2026-11-27T12:50:08.672689+00:00",
-   "is_new": false,
-   "days_listed": 5
+   "days_listed": 48
   },
   {
    "title": "Lead Database Administrator",
@@ -2050,7 +2144,7 @@
    "flags": [
     "vague culture language"
    ],
-   "age_days": 44,
+   "age_days": 45,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -2070,7 +2164,7 @@
    "id": "f572d14f95ae5377",
    "first_seen": "2026-10-20T08:44:40.415719+00:00",
    "is_new": false,
-   "days_listed": 43
+   "days_listed": 44
   },
   {
    "title": "Product Manager II - AI ",
@@ -2086,7 +2180,7 @@
    "flags": [
     "vague culture language"
    ],
-   "age_days": 7,
+   "age_days": 8,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -2105,7 +2199,7 @@
    "id": "6c3444dfc5faaf4f",
    "first_seen": "2026-11-25T13:14:57.464372+00:00",
    "is_new": false,
-   "days_listed": 7
+   "days_listed": 8
   },
   {
    "title": "Forward-Deployed AI Engineer",
@@ -2117,7 +2211,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 29,
+   "age_days": 30,
    "location_tier": 5,
    "location_label": "Hyderabad",
    "experience_bucket": 2,
@@ -2128,8 +2222,8 @@
     "multi-agent",
     "ai engineer",
     "embeddings",
-    "evaluation",
     "guardrails",
+    "evaluation",
     "python",
     "vector",
     "llm"
@@ -2140,7 +2234,7 @@
    "id": "b12da8b27b841f15",
    "first_seen": "2026-09-25T08:59:06.248875+00:00",
    "is_new": false,
-   "days_listed": 68
+   "days_listed": 69
   },
   {
    "title": "Lead Software Engineer - Full Stack",
@@ -2152,9 +2246,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 142 days ago"
+    "posted 143 days ago"
    ],
-   "age_days": 142,
+   "age_days": 143,
    "location_tier": 5,
    "location_label": "Hyderabad",
    "experience_bucket": 2,
@@ -2170,7 +2264,7 @@
    "id": "99eba567d0eb0c37",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 86
+   "days_listed": 87
   }
  ]
 }
