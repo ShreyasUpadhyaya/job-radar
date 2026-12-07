@@ -201,7 +201,7 @@
     "ats": "custom",
     "careers": "https://aivitex.com",
     "slug": "",
-    "source": "unreachable"
+    "source": "custom portal"
   },
   "Alami": {
     "ats": "custom",
@@ -403,9 +403,9 @@
   },
   "BetaPeak": {
     "ats": "custom",
-    "careers": "https://betapeak.com",
+    "careers": "https://betapeak.com/careers",
     "slug": "",
-    "source": "unreachable"
+    "source": "custom portal"
   },
   "Betable": {
     "ats": "custom",
@@ -511,7 +511,7 @@
   },
   "CIEL HR Services": {
     "ats": "custom",
-    "careers": "https://www.cielhr.com/jobs",
+    "careers": "https://www.cielhr.com/careers",
     "slug": "",
     "source": "custom portal"
   },
@@ -571,15 +571,15 @@
   },
   "Chess.com": {
     "ats": "custom",
-    "careers": "https://www.chess.com/jobs",
+    "careers": "https://chess.com",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "Chroma": {
-    "ats": "ashby",
+    "ats": "custom",
     "careers": "https://www.trychroma.com/careers",
-    "slug": "trychroma",
-    "source": "guessed slug trychroma, identity checked"
+    "slug": "",
+    "source": "guess failed identity check"
   },
   "CircleCI": {
     "ats": "greenhouse",
@@ -714,10 +714,10 @@
     "source": "sniffed"
   },
   "Comet": {
-    "ats": "greenhouse",
+    "ats": "custom",
     "careers": "https://www.comet.co/",
-    "slug": "comet",
-    "source": "guessed slug comet, identity checked"
+    "slug": "",
+    "source": "guess failed identity check"
   },
   "Compose": {
     "ats": "custom",
@@ -1087,9 +1087,9 @@
   },
   "Edaify": {
     "ats": "custom",
-    "careers": "https://edaify.com/company/careers",
+    "careers": "https://edaify.com/",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "Edgar": {
     "ats": "custom",
@@ -1230,10 +1230,10 @@
     "source": "custom portal"
   },
   "Eyeo": {
-    "ats": "custom",
+    "ats": "greenhouse",
     "careers": "https://eyeo.com/careers/",
-    "slug": "",
-    "source": "custom portal"
+    "slug": "eyeo",
+    "source": "guessed slug eyeo, identity checked"
   },
   "FATMAP": {
     "ats": "custom",
@@ -1507,7 +1507,7 @@
   },
   "Ghost Inspector": {
     "ats": "custom",
-    "careers": "https://ghostinspector.com/jobs/",
+    "careers": "https://ghostinspector.com/about/",
     "slug": "",
     "source": "custom portal"
   },
@@ -1693,7 +1693,7 @@
   },
   "Multi Recruit": {
     "ats": "custom",
-    "careers": "https://jobs.multirecruit.com/",
+    "careers": "https://www.multirecruit.com/",
     "slug": "",
     "source": "custom portal"
   },
