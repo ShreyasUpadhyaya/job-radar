@@ -1,9 +1,9 @@
 [
  {
-  "title": "Staff Data Scientist",
+  "title": "Applied Scientist II",
   "location": "Bengaluru, in",
-  "url": "https://jobs.smartrecruiters.com/swiggy/postings/6000000001636516",
-  "posted_at": "2026-12-08T07:06:43.028000+00:00",
+  "url": "https://jobs.smartrecruiters.com/swiggy/postings/6000000001640114",
+  "posted_at": "2026-12-09T11:57:35.426000+00:00",
   "description": "",
   "department": "",
   "veto": null,
@@ -12,18 +12,18 @@
   "age_days": 0,
   "location_tier": 4,
   "location_label": "Bengaluru",
-  "experience_bucket": 2,
-  "experience_note": "Senior title",
+  "experience_bucket": 1,
+  "experience_note": "Years not stated",
   "salary_lpa": null,
   "match_score": 35,
   "match_hits": [
-   "data scientist"
+   "applied scientist"
   ],
   "company": "Swiggy",
   "company_tier": "india",
   "portal": "smartrecruiters",
-  "id": "4ef95dbdd30b94e9",
-  "first_seen": "2026-12-08T14:43:22.838673+00:00",
+  "id": "782d9d107c6ff6f9",
+  "first_seen": "2026-12-09T17:05:34.662716+00:00",
   "is_new": true,
   "days_listed": 0
  }
