@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "title": "Data Scientist",
+  "location": "Anywhere",
+  "url": "https://automattic.com/jobs/data-scientist/",
+  "posted_at": "Not specified",
+  "description": "",
+  "department": "Data",
+  "veto": null,
+  "skill_gaps": [],
+  "flags": [],
+  "age_days": null,
+  "location_tier": 0,
+  "location_label": "Remote (Anywhere)",
+  "experience_bucket": 1,
+  "experience_note": "Years not stated",
+  "salary_lpa": null,
+  "match_score": 35,
+  "match_hits": [
+   "data scientist"
+  ],
+  "company": "Automattic",
+  "company_tier": "global",
+  "portal": "custom",
+  "id": "229d6533c33413ce",
+  "first_seen": "2026-12-11T19:54:29.608847+00:00",
+  "is_new": true,
+  "days_listed": 0
+ }
+]
