@@ -207,7 +207,7 @@
     "ats": "custom",
     "careers": "https://alamisharia.co.id",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "Alliance International": {
     "ats": "custom",
@@ -229,7 +229,7 @@
   },
   "Amazon": {
     "ats": "custom",
-    "careers": "https://www.amazon.jobs/en/",
+    "careers": "https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fen",
     "slug": "",
     "source": "custom portal"
   },
@@ -571,15 +571,15 @@
   },
   "Chess.com": {
     "ats": "custom",
-    "careers": "https://chess.com",
+    "careers": "https://www.chess.com/jobs",
     "slug": "",
-    "source": "unreachable"
+    "source": "custom portal"
   },
   "Chroma": {
     "ats": "custom",
     "careers": "https://www.trychroma.com/careers",
     "slug": "",
-    "source": "guess failed identity check"
+    "source": "custom portal"
   },
   "CircleCI": {
     "ats": "greenhouse",
@@ -703,9 +703,9 @@
   },
   "Coingape": {
     "ats": "custom",
-    "careers": "https://coingape.com/careers/",
+    "careers": "https://coingape.com",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "Collabora": {
     "ats": "lever",
@@ -717,7 +717,7 @@
     "ats": "custom",
     "careers": "https://www.comet.co/",
     "slug": "",
-    "source": "guess failed identity check"
+    "source": "custom portal"
   },
   "Compose": {
     "ats": "custom",
@@ -871,7 +871,7 @@
   },
   "DashboardHub": {
     "ats": "custom",
-    "careers": "https://dashboardhub.io",
+    "careers": "https://dashboardhub.io/",
     "slug": "",
     "source": "custom portal"
   },
@@ -1195,9 +1195,9 @@
   },
   "Eternal (Zomato)": {
     "ats": "custom",
-    "careers": "https://www.eternal.com/careers/",
+    "careers": "https://www.zomato.com/careers",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "Etsy": {
     "ats": "custom",
@@ -1321,9 +1321,9 @@
   },
   "FirstMeridian": {
     "ats": "custom",
-    "careers": "https://firstmeridian.com/careers/",
+    "careers": "https://www.firstmeridian.com/",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "Fiverr": {
     "ats": "smartrecruiters",
@@ -1645,9 +1645,9 @@
   },
   "McKinsey": {
     "ats": "custom",
-    "careers": "https://jobs.mckinsey.com/",
+    "careers": "https://www.mckinsey.com/careers/search-jobs",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "Meesho": {
     "ats": "lever",
@@ -1693,7 +1693,7 @@
   },
   "Multi Recruit": {
     "ats": "custom",
-    "careers": "https://www.multirecruit.com/",
+    "careers": "https://www.multirecruit.com/blogs/jobs-knocking-your-door-go-grab-the-opportunity/",
     "slug": "",
     "source": "custom portal"
   },
@@ -1723,7 +1723,7 @@
   },
   "OfBusiness": {
     "ats": "custom",
-    "careers": "https://www.ofbcareers.com/",
+    "careers": "https://www.ofbusiness.com/",
     "slug": "",
     "source": "custom portal"
   },
@@ -1998,14 +1998,14 @@
     "source": "custom portal"
   },
   "Yubi": {
-    "ats": "custom",
+    "ats": "zohorecruit",
     "careers": "https://www.go-yubi.com/careers/",
-    "slug": "",
-    "source": "unreachable"
+    "slug": "go-yubi",
+    "source": "sniffed"
   },
   "Zapak": {
     "ats": "custom",
-    "careers": "https://www.zapak.com/careers",
+    "careers": "https://www.zapak.com",
     "slug": "",
     "source": "custom portal"
   },
