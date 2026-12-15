@@ -2,7 +2,6 @@ company,title,location,experience,salary_lpa,match,portal,posted,url
 Coinbase,"Software Engineer, Security Platform",Remote (India),3+ yrs,44.1,20,greenhouse,2026-12-01T12:17:00-05:00,https://www.coinbase.com/careers/positions/8165441
 Canonical,Software Engineer - Secure Container Images,Remote (Apac),0-7 yrs,,35,greenhouse,2026-08-25T10:07:21-04:00,https://job-boards.greenhouse.io/canonical/jobs/8130859
 Canonical,C++/Rust Graphics and Windowing System Software Engineer - Mir,Remote (Apac),2+ yrs,,27,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/4439935
-Coinbase,Senior Software Engineer - Data Platform,Remote (India),"5+ yrs, senior title",66.1,38,greenhouse,2026-10-30T11:23:25-04:00,https://www.coinbase.com/careers/positions/8325213
 Canonical,MLOps Field Engineer,Remote (Worldwide),Years not stated,,51,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/6783943
 Canonical,Python Engineer,Remote (Worldwide),Years not stated,,42,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/5143074
 Canonical,"Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",Remote (Worldwide),Years not stated,,41,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/5703396
@@ -22,9 +21,11 @@ Canonical,Software Engineer - Solutions Engineering,Remote (Worldwide),Years not
 Canonical,Ubuntu Software Engineer,Remote (Worldwide),Years not stated,,29,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/6707824
 Canonical,Software Engineer - App Stores,Remote (Worldwide),Years not stated,,26,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/3159992
 Canonical,Alliances Field Engineer,Remote (Worldwide),Years not stated,,25,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/3433732
+Canonical,Web Developer,Remote (Worldwide),Years not stated,,20,greenhouse,2026-12-15T10:10:23-05:00,https://job-boards.greenhouse.io/canonical/jobs/2804965
 Coinbase,"Staff Software Engineer, Security Platform",Remote (India),Senior title,94.2,20,greenhouse,2026-12-08T13:47:29-05:00,https://www.coinbase.com/careers/positions/8167571
 Canonical,Embedded Linux Senior Software Engineer - Optimisation,Remote (Worldwide),Senior title,,30,greenhouse,2026-11-22T07:45:59-05:00,https://job-boards.greenhouse.io/canonical/jobs/6189337
 Canonical,Cloud Solutions Architect - Alliances,Remote (Worldwide),Senior title,,25,greenhouse,2026-08-05T18:23:33-04:00,https://job-boards.greenhouse.io/canonical/jobs/5915936
+Appinventiv,AI Engineer And Researcher,Noida,Years not stated,,35,custom,,https://appinventiv.com/careers/ai-engineer
 Turing,Research Engineer,Bengaluru,4-5 yrs,,45,greenhouse,2026-11-20T18:13:36-05:00,https://job-boards.greenhouse.io/turing/jobs/6266941004
 GitLab,Threat Research Engineer,Bangalore,Years not stated,,47,greenhouse,2026-12-03T06:36:18-05:00,https://job-boards.greenhouse.io/gitlab/jobs/8867649002
 Meesho,Data Scientist III (Team- Valmo),Bangalore,Years not stated,,41,lever,2025-09-11T09:40:42.019000+00:00,https://jobs.lever.co/meesho/9c642a77-5b07-40a2-a7f0-0c396b2b97c5
@@ -35,7 +36,6 @@ Turing,Forward-Deployed AI Engineer,Bengaluru,8+ yrs,,66,greenhouse,2026-11-03T1
 Equal Experts,Lead Gen-AI Engineer,Bengaluru,Senior title,,57,greenhouse,2026-09-30T01:01:19-04:00,https://job-boards.greenhouse.io/equalexperts/jobs/8538926002
 MinIO,Field Chief Technology Officer (Field CTO),Bengaluru / Remote,10+ yrs,,46,greenhouse,2026-11-14T00:00:22-05:00,https://job-boards.greenhouse.io/minio/jobs/5380066008
 Atlan,Staff Software Engineer - Infrastructure,India,Senior title,,45,ashby,2026-10-23T14:44:45.243000+00:00,https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5
-Coursera,Senior AI Specialist,India,Senior title,,42,greenhouse,2026-11-24T15:24:49-05:00,https://job-boards.greenhouse.io/coursera/jobs/6261069004
 Zapier,Sr. Backend Engineer,India,Senior title,,42,ashby,2026-12-02T23:11:51.863000+00:00,https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8
 Elastic,Consulting Architect - Search,India,Senior title,,39,greenhouse,2026-12-08T14:44:03-05:00,https://jobs.elastic.co/jobs
 Equal Experts,Senior Data Engineer,India,Senior title,,35,greenhouse,2026-02-12T03:38:29-05:00,https://job-boards.greenhouse.io/equalexperts/jobs/5823892002
