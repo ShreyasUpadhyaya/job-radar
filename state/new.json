@@ -2,7 +2,7 @@
  {
   "title": "AI Engineer And Researcher",
   "location": "Noida, Uttar Pradesh",
-  "url": "https://appinventiv.com/careers/ai-engineer-and-researcher",
+  "url": "https://appinventiv.com/careers/ai-engineer-researcher",
   "posted_at": null,
   "description": "",
   "department": "",
@@ -22,38 +22,8 @@
   "company": "Appinventiv",
   "company_tier": "noida",
   "portal": "custom",
-  "id": "dc8acc777c2d26bb",
-  "first_seen": "2026-12-16T14:40:08.320957+00:00",
-  "is_new": true,
-  "days_listed": 0
- },
- {
-  "title": "Full Stack Engineer",
-  "location": "Bangalore",
-  "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197",
-  "posted_at": "Posted Today",
-  "description": "R174197",
-  "department": "",
-  "veto": null,
-  "skill_gaps": [],
-  "flags": [
-   "thin description"
-  ],
-  "age_days": null,
-  "location_tier": 4,
-  "location_label": "Bangalore",
-  "experience_bucket": 1,
-  "experience_note": "Years not stated",
-  "salary_lpa": null,
-  "match_score": 20,
-  "match_hits": [
-   "full stack engineer"
-  ],
-  "company": "Adobe",
-  "company_tier": "india",
-  "portal": "workday",
-  "id": "15e482687a9652ae",
-  "first_seen": "2026-12-16T14:40:08.320957+00:00",
+  "id": "faa36001deb7b76a",
+  "first_seen": "2026-12-17T10:12:47.486415+00:00",
   "is_new": true,
   "days_listed": 0
  }
