@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:12:47.486415+00:00",
+ "generated_at": "2026-12-18T09:54:13.901398+00:00",
  "cadence": "daily",
  "companies_checked": 174,
  "companies_total": 347,
@@ -36,6 +36,7 @@
   "DroneDeploy": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Droom": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "DuckDuckGo": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
+  "EBSCO Information Services": "HTTPStatusError: Client error '405 Not Allowed' for url 'https://careers-ebscoind.icims.com/jobs/search?ss=1&searchRelation=keyword_all&in_iframe=1'",
   "EPAM": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "EarthOfDrones": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "EaseMyTrip": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
@@ -76,12 +77,12 @@
   "Zypp Electric": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "redBus": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'"
  },
- "postings_seen": 3740,
+ "postings_seen": 3703,
  "duplicates_merged": 0,
  "matches": 47,
  "vetoed": {},
- "new_today": 1,
- "closed_since": 0,
+ "new_today": 0,
+ "closed_since": 1,
  "jobs": [
   {
    "title": "Software Engineer, Security Platform",
@@ -96,7 +97,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 15,
+   "age_days": 16,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 0,
@@ -112,7 +113,7 @@
    "id": "486ab52c4ff4a137",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer - Secure Container Images",
@@ -127,9 +128,9 @@
     "rust"
    ],
    "flags": [
-    "posted 113 days ago"
+    "posted 114 days ago"
    ],
-   "age_days": 113,
+   "age_days": 114,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 0,
@@ -139,8 +140,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "python",
     "docker",
+    "python",
     "ci/cd"
    ],
    "company": "Canonical",
@@ -149,7 +150,7 @@
    "id": "210e4fe5a367aeda",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
@@ -163,9 +164,9 @@
     "rust"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 0,
@@ -183,7 +184,7 @@
    "id": "5f91dffa74c5f3b2",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "MLOps Field Engineer",
@@ -199,9 +200,9 @@
     "kubeflow"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -223,7 +224,7 @@
    "id": "89a6bbd45c957422",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Python Engineer",
@@ -239,9 +240,9 @@
     "grpc"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -253,8 +254,8 @@
     "kubernetes",
     "docker",
     "edge",
-    "c++",
-    "sql"
+    "sql",
+    "c++"
    ],
    "company": "Canonical",
    "company_tier": "global",
@@ -262,7 +263,7 @@
    "id": "5d24f8c1907d1205",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
@@ -278,9 +279,9 @@
     "clickhouse"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -291,9 +292,9 @@
     "software engineer",
     "kubernetes",
     "airflow",
+    "docker",
     "mlflow",
     "python",
-    "docker",
     "aws"
    ],
    "company": "Canonical",
@@ -302,7 +303,7 @@
    "id": "3cd0e0c2f8129887",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer - Python and K8s",
@@ -314,9 +315,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -327,8 +328,8 @@
     "software engineer",
     "kubernetes",
     "real-time",
-    "python",
     "docker",
+    "python",
     "edge"
    ],
    "company": "Canonical",
@@ -337,7 +338,7 @@
    "id": "fc7005194a2a0bcf",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer - Python - Container Images",
@@ -351,9 +352,9 @@
     "go"
    ],
    "flags": [
-    "posted 113 days ago"
+    "posted 114 days ago"
    ],
-   "age_days": 113,
+   "age_days": 114,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -363,8 +364,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "python",
     "docker",
+    "python",
     "ci/cd",
     "edge"
    ],
@@ -374,7 +375,7 @@
    "id": "71a7fb06055356bb",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer, Cloud - Sustaining Engineering",
@@ -388,9 +389,9 @@
     "go"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -399,10 +400,10 @@
    "match_score": 38,
    "match_hits": [
     "software engineer",
-    "kubernetes",
     "postgresql",
-    "python",
+    "kubernetes",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -411,7 +412,7 @@
    "id": "6f24a2c795ced861",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer - L3 Support",
@@ -425,9 +426,9 @@
     "go"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -436,10 +437,10 @@
    "match_score": 38,
    "match_hits": [
     "software engineer",
-    "kubernetes",
     "postgresql",
-    "python",
+    "kubernetes",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -448,7 +449,7 @@
    "id": "b95c5600b7c162ba",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer, Sustaining Engineering",
@@ -462,9 +463,9 @@
     "go"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -473,10 +474,10 @@
    "match_score": 38,
    "match_hits": [
     "software engineer",
-    "kubernetes",
     "postgresql",
-    "python",
+    "kubernetes",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -485,7 +486,7 @@
    "id": "3fd2583778e05409",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Linux Devices Software Engineer",
@@ -500,9 +501,9 @@
     "rust"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -522,7 +523,7 @@
    "id": "8e35405280dd53e6",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
@@ -534,7 +535,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 24,
+   "age_days": 25,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -544,8 +545,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "python",
     "docker",
+    "python",
     "c++"
    ],
    "company": "Canonical",
@@ -554,7 +555,7 @@
    "id": "ce1d173b849babb6",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
@@ -569,7 +570,7 @@
     "golang"
    ],
    "flags": [],
-   "age_days": 27,
+   "age_days": 28,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -588,7 +589,7 @@
    "id": "0eddfe107c2f48f3",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
@@ -604,7 +605,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 30,
+   "age_days": 31,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -623,7 +624,7 @@
    "id": "8a20d9a2c4c4ffb6",
    "first_seen": "2026-11-17T12:11:40.940561+00:00",
    "is_new": false,
-   "days_listed": 29
+   "days_listed": 30
   },
   {
    "title": "Junior Ubuntu Software Engineer",
@@ -638,9 +639,9 @@
     "rust"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -659,7 +660,7 @@
    "id": "52929cfe97d8f85a",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU ",
@@ -674,9 +675,9 @@
     "rust"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -695,7 +696,7 @@
    "id": "ce408466319dc35b",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Security Software Engineer",
@@ -713,9 +714,9 @@
     "php"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -734,7 +735,36 @@
    "id": "be1de3b5e41341f4",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
+  },
+  {
+   "title": "Backend Engineer - Python",
+   "location": "Remote - India",
+   "url": "https://www.axelerant.com/careers/backend-engineer-python-remote-india",
+   "posted_at": "Open now",
+   "description": "",
+   "department": "RemoteFull-time",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": null,
+   "location_tier": 0,
+   "location_label": "Remote (India)",
+   "experience_bucket": 1,
+   "experience_note": "Years not stated",
+   "salary_lpa": null,
+   "match_score": 31,
+   "match_hits": [
+    "backend engineer",
+    "python"
+   ],
+   "company": "Axelerant",
+   "company_tier": "global",
+   "portal": "custom",
+   "id": "330b83453282e8ec",
+   "first_seen": "2026-11-16T12:00:51.804676+00:00",
+   "is_new": false,
+   "days_listed": 31
   },
   {
    "title": "Software Engineer - Solutions Engineering",
@@ -748,7 +778,7 @@
     "golang"
    ],
    "flags": [],
-   "age_days": 36,
+   "age_days": 37,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -766,7 +796,7 @@
    "id": "7310719a2be22e45",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Ubuntu Software Engineer",
@@ -781,9 +811,9 @@
     "rust"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -801,7 +831,7 @@
    "id": "6caffa67411ed0e3",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer - App Stores",
@@ -815,9 +845,9 @@
     "golang"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -834,7 +864,7 @@
    "id": "4727884cced45711",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Alliances Field Engineer",
@@ -850,9 +880,9 @@
     "cassandra"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -860,12 +890,12 @@
    "salary_lpa": null,
    "match_score": 25,
    "match_hits": [
-    "kubernetes",
     "postgresql",
+    "kubernetes",
     "mongodb",
     "python",
-    "spark",
     "kafka",
+    "spark",
     "edge",
     "aws"
    ],
@@ -875,7 +905,7 @@
    "id": "37cb7a5898f98ab3",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Web Developer",
@@ -887,7 +917,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 1,
+   "age_days": 2,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -905,7 +935,7 @@
    "id": "1de31147d8c6dd6a",
    "first_seen": "2026-12-15T23:31:43.347369+00:00",
    "is_new": false,
-   "days_listed": 1
+   "days_listed": 2
   },
   {
    "title": "Staff Software Engineer, Security Platform",
@@ -920,7 +950,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 8,
+   "age_days": 9,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 2,
@@ -936,7 +966,7 @@
    "id": "4a3092df3189ad5c",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Embedded Linux Senior Software Engineer - Optimisation",
@@ -948,7 +978,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 24,
+   "age_days": 25,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 2,
@@ -967,7 +997,7 @@
    "id": "8c5234f46a324b14",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Cloud Solutions Architect - Alliances",
@@ -983,9 +1013,9 @@
     "cassandra"
    ],
    "flags": [
-    "posted 133 days ago"
+    "posted 134 days ago"
    ],
-   "age_days": 133,
+   "age_days": 134,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 2,
@@ -993,12 +1023,12 @@
    "salary_lpa": null,
    "match_score": 25,
    "match_hits": [
-    "kubernetes",
     "postgresql",
+    "kubernetes",
     "mongodb",
     "python",
-    "spark",
     "kafka",
+    "spark",
     "edge",
     "aws"
    ],
@@ -1008,12 +1038,12 @@
    "id": "ae88c5d854f51f22",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
-   "title": "AI Engineer And Researcher",
+   "title": "AI Engineer And Reseracher",
    "location": "Noida, Uttar Pradesh",
-   "url": "https://appinventiv.com/careers/ai-engineer-researcher",
+   "url": "https://appinventiv.com/careers/ai-engineer-and-researcher",
    "posted_at": null,
    "description": "",
    "department": "",
@@ -1033,10 +1063,10 @@
    "company": "Appinventiv",
    "company_tier": "noida",
    "portal": "custom",
-   "id": "faa36001deb7b76a",
-   "first_seen": "2026-12-17T10:12:47.486415+00:00",
-   "is_new": true,
-   "days_listed": 0
+   "id": "dc8acc777c2d26bb",
+   "first_seen": "2026-12-16T14:40:08.320957+00:00",
+   "is_new": false,
+   "days_listed": 1
   },
   {
    "title": "Research Engineer",
@@ -1048,7 +1078,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 26,
+   "age_days": 27,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 0,
@@ -1069,7 +1099,7 @@
    "id": "6dad380211ba1896",
    "first_seen": "2026-11-21T11:29:47.445560+00:00",
    "is_new": false,
-   "days_listed": 25
+   "days_listed": 26
   },
   {
    "title": "Threat Research Engineer",
@@ -1085,7 +1115,7 @@
     "gcp"
    ],
    "flags": [],
-   "age_days": 13,
+   "age_days": 14,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1094,8 +1124,8 @@
    "match_score": 47,
    "match_hits": [
     "research engineer",
-    "langchain",
     "langgraph",
+    "langchain",
     "python",
     "ci/cd",
     "llm"
@@ -1106,7 +1136,7 @@
    "id": "231985c5bc357943",
    "first_seen": "2026-12-04T04:38:16.556808+00:00",
    "is_new": false,
-   "days_listed": 13
+   "days_listed": 14
   },
   {
    "title": "Data Scientist III (Team- Valmo)",
@@ -1118,9 +1148,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 462 days ago"
+    "posted 463 days ago"
    ],
-   "age_days": 462,
+   "age_days": 463,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1139,7 +1169,7 @@
    "id": "f2d993091a5cccd2",
    "first_seen": "2026-10-13T10:50:06.367836+00:00",
    "is_new": false,
-   "days_listed": 64
+   "days_listed": 65
   },
   {
    "title": "Data Scientist III",
@@ -1151,9 +1181,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 1133 days ago"
+    "posted 1134 days ago"
    ],
-   "age_days": 1133,
+   "age_days": 1134,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1169,7 +1199,7 @@
    "id": "59e8dcd0b3f7e4e6",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Software Engineer, Backend",
@@ -1181,9 +1211,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 3093 days ago"
+    "posted 3094 days ago"
    ],
-   "age_days": 3093,
+   "age_days": 3094,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 1,
@@ -1199,7 +1229,7 @@
    "id": "5fad81823b936e45",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Forward-Deployed AI Engineer",
@@ -1211,7 +1241,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 43,
+   "age_days": 44,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1219,11 +1249,11 @@
    "salary_lpa": null,
    "match_score": 66,
    "match_hits": [
-    "multi-agent",
     "ai engineer",
+    "multi-agent",
     "embeddings",
-    "evaluation",
     "guardrails",
+    "evaluation",
     "vector",
     "python",
     "rag"
@@ -1234,7 +1264,7 @@
    "id": "4bc261e756fa0fc6",
    "first_seen": "2026-09-25T08:59:06.248875+00:00",
    "is_new": false,
-   "days_listed": 83
+   "days_listed": 84
   },
   {
    "title": "Lead Gen-AI Engineer",
@@ -1246,9 +1276,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 78 days ago"
+    "posted 79 days ago"
    ],
-   "age_days": 78,
+   "age_days": 79,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1269,7 +1299,7 @@
    "id": "cc9cd6cb8715e76b",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Field Chief Technology Officer (Field CTO)",
@@ -1284,7 +1314,7 @@
     "ray"
    ],
    "flags": [],
-   "age_days": 33,
+   "age_days": 34,
    "location_tier": 4,
    "location_label": "Bengaluru / Remote",
    "experience_bucket": 2,
@@ -1307,7 +1337,7 @@
    "id": "e73ffdf1e4f2f9f8",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Staff Software Engineer - Infrastructure",
@@ -1323,9 +1353,9 @@
     "clickhouse"
    ],
    "flags": [
-    "posted 54 days ago"
+    "posted 55 days ago"
    ],
-   "age_days": 54,
+   "age_days": 55,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1334,9 +1364,9 @@
    "match_score": 45,
    "match_hits": [
     "software engineer",
+    "guardrails",
     "kubernetes",
     "evaluation",
-    "guardrails",
     "ci/cd",
     "edge",
     "aws"
@@ -1347,7 +1377,7 @@
    "id": "f538d87d72170116",
    "first_seen": "2026-10-08T10:47:21.919462+00:00",
    "is_new": false,
-   "days_listed": 69
+   "days_listed": 70
   },
   {
    "title": "Sr. Backend Engineer",
@@ -1362,7 +1392,7 @@
     "terraform"
    ],
    "flags": [],
-   "age_days": 14,
+   "age_days": 15,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1371,9 +1401,9 @@
    "match_score": 42,
    "match_hits": [
     "backend engineer",
-    "kubernetes",
-    "typescript",
     "guardrails",
+    "typescript",
+    "kubernetes",
     "telemetry",
     "python"
    ],
@@ -1383,45 +1413,7 @@
    "id": "b6c10ce5dc0e4170",
    "first_seen": "2026-12-03T02:45:13.094855+00:00",
    "is_new": false,
-   "days_listed": 14
-  },
-  {
-   "title": "Consulting Architect - Search",
-   "location": "India",
-   "url": "https://jobs.elastic.co/jobs",
-   "posted_at": "2026-12-08T14:44:03-05:00",
-   "description": "div class= content-intro p Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI. /p /div h3 strong What is the Role /strong /h3 p We are seeking an exceptional and highly experienced nbsp; strong Consulting Architect /strong to join our Global Capability Center. This senior role is critical to the success of our global customers, focusing on the strategic design and hands-on implementation of the Elastic Stack with focus on Search AI. /p p You will serve as a trusted technical architect and consultant, working with complex enterprise environments to translate business challenges into robust, scalable, and value-driven Elastic solutions. The role requires a blend of deep technical expertise, senior-level consulting acumen, and the ability to work effectively across time zones, with both remote support and required on-site client engagement. /p h3 strong What You Will Be Doing /strong /h3 p As a member of our professional services team you will deliver Elastic solutions and Elastic stack expertise to drive customer business value from our products. Work with clients to facilitate strategy, roadmap, design, and sizing in workshops. You will apply your soft skills to advocate for your customers, build relationships and exhibit strong communications skills. Comfortability working remotely or on-site in a highly distributed team. Your activities will include end-to-end delivery of ground-breaking Elastic projects to our customers, as well as development of proof-of-concepts that highlight the value of the Elastic Stack and its solutions. Other topics will include Elastic solutions adaption and acceleration along with data modeling, query development and optimization, cluster tuning and scaling with a focus on fast search and analytics at scale. /p p Daily tasks include driving and handling the objectives, requirements gathering, project tasks, project status, dependencies, and timelines, to ensure engagements are delivered optimally and on time while meeting and exceeding the customer objectives. Your goal is to make your customers love Elastic and achieve amazing value from the platform! /p p Work across teams with engineering, product management, and support teams to identify feature improvements, extensions, and product defects. Facilitate feedback from the field back to the product. Engage with the Elastic Sales team to scope opportunities while assessing technical risks, questions, or concerns. Be a mentor to your team members, while also learning from them to accelerate your skills /p h3 strong What You Bring /strong /h3 p strong Essential Qualifications /strong /p ul li strong Elastic Certification: /strong strong Required /strong \u2013 Active strong Elastic Certified Engineer /strong certification is mandatory. /li li strong Experience: /strong Minimum of 7+ strong years /strong as a Consulting Architect, Senior Technical Consultant, or equivalent senior IT functional role. /li li strong Consulting History: /strong A strong history of working as a Consultant delivering professional services engagements in complex enterprise environments. /li li strong Domain Expertise: /strong Proven experience in deploying solutions using Elastic core domain: strong Enterprise Search /strong . /li li Experience in solving complex technical search problems in terms of relevancy, scaling, performance fine-tuning, building a platform to handle high query throughputs and indexing throughput, benchmarking clusters to achieve optimal performance. /li li Experience in leading and delivering Enterprise Search projects at both the architectural and program level. /li li Experience in strong GenAI /strong , strong Retrieval Augmented Generation (RAG) and vector embeddings. /strong /li li Deep understanding of distributed architecture including application, database and systems. /li li strong Cloud amp; Infrastructure: /strong Hands-on experience with on-prem systems and/or major public/private cloud platforms (AWS, Azure, GCP). /li li strong Technical Depth: /strong Hands-on experience in Linux, networking, security, containerization (Docker/Kubernetes), and infrastructure automation. /li li strong Programming/Scripting: /strong Experience utilizing programming or scripting languages in a corporate environment (e.g., Python, Javascript, Go). /li li strong Communication: /strong Exceptional customer advocacy, relationship-building, and soft skills including whiteboarding and driving architectural conversations. Proven ability to lead and articulate technical solutions to stakeholders. /li li strong Travel: /strong Ability and willingness to travel to client sites periodically as required for project success strong (up to 20%) nbsp; /strong /li li strong Work Style: /strong Comfortable working effectively in a highly distributed and remote team, spanning multiple global time zones. /li li BS or Master&#39;s degree in Computer Science or a related technical field. /li /ul h3 strong Bonus Points /strong /h3 ul li Familiarity/Experience in implementing similar products in Search Domain(Solr, Algolia, Open Search) /li li Any cloud service provider&#39;s - Gen AI certification. /li li Additional Elastic Certifications (e.g., Elastic Certified Analyst, Specializations) and/or specialization in machine learning, data analytics. /li li Experience working closely with a pre-sales organization in scoping customer needs and delivering against a Statement of Wor",
-   "department": "Consulting - Global - COE",
-   "veto": null,
-   "skill_gaps": [
-    "go",
-    "gcp"
-   ],
-   "flags": [],
-   "age_days": 8,
-   "location_tier": 4,
-   "location_label": "India",
-   "experience_bucket": 2,
-   "experience_note": "Senior title",
-   "salary_lpa": null,
-   "match_score": 39,
-   "match_hits": [
-    "fine-tuning",
-    "kubernetes",
-    "embeddings",
-    "vector",
-    "python",
-    "docker",
-    "rag",
-    "aws"
-   ],
-   "company": "Elastic",
-   "company_tier": "global",
-   "portal": "greenhouse",
-   "id": "d8dd6094548c522b",
-   "first_seen": "2026-09-07T09:50:21.309043+00:00",
-   "is_new": false,
-   "days_listed": 101
+   "days_listed": 15
   },
   {
    "title": "Senior Data Engineer",
@@ -1437,9 +1429,9 @@
     "gcp"
    ],
    "flags": [
-    "posted 308 days ago"
+    "posted 309 days ago"
    ],
-   "age_days": 308,
+   "age_days": 309,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1459,7 +1451,7 @@
    "id": "e060dee28bc45c7f",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Field Architect ",
@@ -1473,7 +1465,7 @@
     "databricks"
    ],
    "flags": [],
-   "age_days": 33,
+   "age_days": 34,
    "location_tier": 4,
    "location_label": "Bengaluru / Remote",
    "experience_bucket": 2,
@@ -1486,8 +1478,8 @@
     "tensorflow",
     "inference",
     "pytorch",
-    "spark",
     "kafka",
+    "spark",
     "edge"
    ],
    "company": "MinIO",
@@ -1496,7 +1488,7 @@
    "id": "706cbf44d771a761",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   },
   {
    "title": "Staff Devops Engineer",
@@ -1512,9 +1504,9 @@
     "terraform"
    ],
    "flags": [
-    "posted 283 days ago"
+    "posted 284 days ago"
    ],
-   "age_days": 283,
+   "age_days": 284,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1524,8 +1516,8 @@
    "match_hits": [
     "kubernetes",
     "real-time",
-    "python",
     "docker",
+    "python",
     "ci/cd",
     "edge",
     "aws"
@@ -1536,13 +1528,13 @@
    "id": "48b4f9ba103b81a2",
    "first_seen": "2026-11-13T11:17:43.006964+00:00",
    "is_new": false,
-   "days_listed": 33
+   "days_listed": 34
   },
   {
    "title": "Staff Software Engineer, Security Platform: Authentication",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
-   "posted_at": "2026-11-10T22:06:50-05:00",
+   "posted_at": "2026-12-18T03:36:37-05:00",
    "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h2 An overview of this role /h2 p As a Staff Software Engineer on GitLab&#39;s Authentication team, you&#39;ll be the technical lead for how every user, application, token, and automated agent proves who it is on GitLab.com, Self-Managed, and Dedicated. /p p We&#39;re an OAuth 2.0 and OpenID Connect (OIDC) provider for millions of users. We also accept identity from enterprise identity providers through Security Assertion Markup Language (SAML) and Lightweight Directory Access Protocol (LDAP). Behind that sit more than ten token types and several session methods that grew inside the Ruby on Rails monolith. You&#39;ll help us move this work onto GATE, GitLab&#39;s new authentication and authorization platform. GATE exchanges external credentials for short-lived tokens at the edge through a Secure Token Service written in Go.You&#39;ll set our technical direction, lead the hardest protocol and migration work yourself, and help senior engineers own the rest. /p p Our projects include: /p ul li value= 1 strong strong class= textBold OAuth across Cells: /strong /strong Making OAuth clients, grants, and tokens work when users and organizations live in different cells /li li value= 2 strong strong class= textBold Global identities: /strong /strong One user identity that works across organizations and cells /li li value= 3 strong strong class= textBold Token consolidation: /strong /strong Reducing the number of token types and moving token issuance and validation out of the monolith /li li value= 4 strong strong class= textBold Identity for artificial intelligence (AI) agents and workloads: /strong /strong OAuth for Model Context Protocol (MCP) clients, workload identity federation, and service identities with narrow scopes /li /ul h2 What you&#39;ll do /h2 ul li value= 1 Own the technical direction for authentication protocols at GitLab, including OAuth 2.0, OIDC, SAML, and token exchange, across the Rails monolith and GATE services. /li li value= 2 Write and drive design documents and architecture decision records (ADRs) for multi-quarter work, then break that work into increments that ship behind feature flags. /li li value= 3 Lead migrations that must not break existing customers: token formats, client and grant state, and session behavior on GitLab.com, Self-Managed, and Dedicated. /li li value= 4 Be hands-on in the most complex parts of the code, in Ruby on Rails and Go, and review the designs and merge requests of other engineers. /li li value= 5 Agree interface contracts with the GATE Core, GATE Infra, Authorization, and Tenant Scale (Cells and Organizations) teams, and keep them current as the architecture changes. /li li value= 6 Treat authentication as a security and availability boundary: threat-model new flows, add rate limits and abuse controls, and lead the technical response to authentication incidents. /li li value= 7 Mentor senior and intermediate engineers on the team and raise the protocol and security knowledge of the whole group. /li li value= 8 Work asynchronously with engineers in India, Europe, and the Americas, with most decisions made in writing. /li li span data-sheets-root= 1 Take part in on-call or operational support where your team\u2019s ownership model requires it. /span /li /ul h2 What you&#39;ll bring /h2 ul li value= 1 Significant experience building and running production authentication or identity systems at scale, with technical leadership across teams that moves unclear problems to written decisions and shipped code. /li li value= 2 Deep, hands-on knowledge of OAuth 2.0 and OIDC: authorization code with Proof Key for Code Exchange (PKCE), refresh token rotation, token exchange, client registration, scopes, and JSON Web Tokens (JWTs) with signing keys and key rotation. /li li value= 3 Working knowledge of SAML 2.0 single sign-on and enterprise identity integration (LDAP, System for Cross-domain Identity Management (SCIM), or similar). /li li value= 4 Strong production experience in Ruby on Rails or Go, willingness to work in both, and experience with careful refactors, feature-flagged rollouts, and backward-compatible migrations in large, long-lived codebases. /li li value= 5 A security mindset. You think about token theft, replay, revocation, and blast radius before you think about elegance. /li li value= 6 Experience with multi-tenant software as a service (SaaS) systems, including data isolation and performance under high request volume. /li li value= 7 Clear, concise written English and comfort working in an all-rem",
    "department": "Sec Engineering",
    "veto": null,
@@ -1551,7 +1543,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 36,
+   "age_days": 0,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -1568,7 +1560,7 @@
    "id": "8f968015b7704d36",
    "first_seen": "2026-11-11T11:16:45.458954+00:00",
    "is_new": false,
-   "days_listed": 35
+   "days_listed": 36
   },
   {
    "title": "Staff Software Engineer, Security Foundations",
@@ -1584,7 +1576,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 35,
+   "age_days": 36,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -1601,7 +1593,7 @@
    "id": "25450d4218963fa4",
    "first_seen": "2026-10-31T09:50:54.914956+00:00",
    "is_new": false,
-   "days_listed": 47
+   "days_listed": 48
   },
   {
    "title": "Lead Database Administrator",
@@ -1618,9 +1610,9 @@
    ],
    "flags": [
     "vague culture language",
-    "posted 59 days ago"
+    "posted 60 days ago"
    ],
-   "age_days": 59,
+   "age_days": 60,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1640,7 +1632,7 @@
    "id": "f572d14f95ae5377",
    "first_seen": "2026-10-20T08:44:40.415719+00:00",
    "is_new": false,
-   "days_listed": 58
+   "days_listed": 59
   },
   {
    "title": "Product Manager II - AI ",
@@ -1656,7 +1648,7 @@
    "flags": [
     "vague culture language"
    ],
-   "age_days": 21,
+   "age_days": 22,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1675,7 +1667,7 @@
    "id": "6c3444dfc5faaf4f",
    "first_seen": "2026-11-25T13:14:57.464372+00:00",
    "is_new": false,
-   "days_listed": 21
+   "days_listed": 22
   },
   {
    "title": "Forward-Deployed AI Engineer",
@@ -1687,7 +1679,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 43,
+   "age_days": 44,
    "location_tier": 5,
    "location_label": "Hyderabad",
    "experience_bucket": 2,
@@ -1695,11 +1687,11 @@
    "salary_lpa": null,
    "match_score": 66,
    "match_hits": [
-    "multi-agent",
     "ai engineer",
+    "multi-agent",
     "embeddings",
-    "evaluation",
     "guardrails",
+    "evaluation",
     "vector",
     "python",
     "rag"
@@ -1710,7 +1702,7 @@
    "id": "b12da8b27b841f15",
    "first_seen": "2026-09-25T08:59:06.248875+00:00",
    "is_new": false,
-   "days_listed": 83
+   "days_listed": 84
   },
   {
    "title": "Lead Software Engineer - Full Stack",
@@ -1722,9 +1714,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 156 days ago"
+    "posted 157 days ago"
    ],
-   "age_days": 156,
+   "age_days": 157,
    "location_tier": 5,
    "location_label": "Hyderabad",
    "experience_bucket": 2,
@@ -1740,7 +1732,7 @@
    "id": "99eba567d0eb0c37",
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
-   "days_listed": 101
+   "days_listed": 102
   }
  ]
 }
