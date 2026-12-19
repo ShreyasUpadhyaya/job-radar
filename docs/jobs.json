@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:54:13.901398+00:00",
+ "generated_at": "2026-12-19T09:29:26.796618+00:00",
  "cadence": "daily",
  "companies_checked": 174,
  "companies_total": 347,
@@ -9,7 +9,7 @@
   "Bank of America": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-us/jobs'",
   "Bitovi": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Blackstone": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs'",
-  "Bloc": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://osv-chegg.wd5.myworkdayjobs.com/wday/cxs/osv-chegg/Chegg/jobs'",
+  "Bloc": "HTTPStatusError: Client error '422 Unprocessable Entity' for url 'https://osv-chegg.wd5.myworkdayjobs.com/wday/cxs/osv-chegg/Chegg/jobs'",
   "BrowserStack": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs'",
   "CashKaro": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Chargebee": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
@@ -55,7 +55,6 @@
   "Heidrick & Struggles India": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://heidrick.wd1.myworkdayjobs.com/wday/cxs/heidrick/heidrickandstruggles/jobs'",
   "Jupiter": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Khatabook": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
-  "Mastercard": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs'",
   "Microsoft": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Moglix": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "Navi": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
@@ -77,12 +76,12 @@
   "Zypp Electric": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'",
   "redBus": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v2/scrape'"
  },
- "postings_seen": 3703,
- "duplicates_merged": 0,
- "matches": 47,
+ "postings_seen": 3720,
+ "duplicates_merged": 1,
+ "matches": 50,
  "vetoed": {},
- "new_today": 0,
- "closed_since": 1,
+ "new_today": 6,
+ "closed_since": 0,
  "jobs": [
   {
    "title": "Software Engineer, Security Platform",
@@ -97,7 +96,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 16,
+   "age_days": 17,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 0,
@@ -128,9 +127,9 @@
     "rust"
    ],
    "flags": [
-    "posted 114 days ago"
+    "posted 115 days ago"
    ],
-   "age_days": 114,
+   "age_days": 115,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 0,
@@ -140,8 +139,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "docker",
     "python",
+    "docker",
     "ci/cd"
    ],
    "company": "Canonical",
@@ -164,9 +163,9 @@
     "rust"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 0,
@@ -200,9 +199,9 @@
     "kubeflow"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -211,8 +210,8 @@
    "match_score": 51,
    "match_hits": [
     "kubernetes",
-    "mlflow",
     "python",
+    "mlflow",
     "spark",
     "mlops",
     "aws",
@@ -240,9 +239,9 @@
     "grpc"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -279,9 +278,9 @@
     "clickhouse"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -292,9 +291,9 @@
     "software engineer",
     "kubernetes",
     "airflow",
-    "docker",
-    "mlflow",
     "python",
+    "mlflow",
+    "docker",
     "aws"
    ],
    "company": "Canonical",
@@ -315,9 +314,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -328,8 +327,8 @@
     "software engineer",
     "kubernetes",
     "real-time",
-    "docker",
     "python",
+    "docker",
     "edge"
    ],
    "company": "Canonical",
@@ -352,9 +351,9 @@
     "go"
    ],
    "flags": [
-    "posted 114 days ago"
+    "posted 115 days ago"
    ],
-   "age_days": 114,
+   "age_days": 115,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -364,8 +363,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "docker",
     "python",
+    "docker",
     "ci/cd",
     "edge"
    ],
@@ -389,9 +388,9 @@
     "go"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -400,10 +399,10 @@
    "match_score": 38,
    "match_hits": [
     "software engineer",
-    "postgresql",
     "kubernetes",
-    "docker",
+    "postgresql",
     "python",
+    "docker",
     "c++"
    ],
    "company": "Canonical",
@@ -426,9 +425,9 @@
     "go"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -437,10 +436,10 @@
    "match_score": 38,
    "match_hits": [
     "software engineer",
-    "postgresql",
     "kubernetes",
-    "docker",
+    "postgresql",
     "python",
+    "docker",
     "c++"
    ],
    "company": "Canonical",
@@ -463,9 +462,9 @@
     "go"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -474,10 +473,10 @@
    "match_score": 38,
    "match_hits": [
     "software engineer",
-    "postgresql",
     "kubernetes",
-    "docker",
+    "postgresql",
     "python",
+    "docker",
     "c++"
    ],
    "company": "Canonical",
@@ -501,9 +500,9 @@
     "rust"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -535,7 +534,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 25,
+   "age_days": 26,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -545,8 +544,8 @@
    "match_hits": [
     "software engineer",
     "kubernetes",
-    "docker",
     "python",
+    "docker",
     "c++"
    ],
    "company": "Canonical",
@@ -570,7 +569,7 @@
     "golang"
    ],
    "flags": [],
-   "age_days": 28,
+   "age_days": 29,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -594,8 +593,8 @@
   {
    "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
    "location": "Home based - Worldwide",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
-   "posted_at": "2026-11-16T08:39:36-05:00",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
+   "posted_at": "2026-12-18T08:07:35-05:00",
    "description": "p We are hiring strong 2026 and 2027 Graduate Software Engineers /strong into engineering teams around the world. As a global platform company we offer a wide range of software engineering challenges, in both open source products and commercial business systems. We have teams that work in a variety of languages, typically Python, Golang, Rust, C/C++, JavaScript and of course... Bash. We work from the very lowest levels of the Linux system - BIOS and boot loaders, firmware, kernel and drivers, all the way up to desktop applications and containers. We work on tiny devices like the Raspberry Pi and new RISC-V boards, all the way up to supercomputers, clouds and Kubernetes clusters. We work on compilers and toolchains, and we work on security, cryptography, performance and documentation. Some of our teams focus on packaging thousands of pieces of software, others focus on deep contributions to a single body of code. /p p If you are excited about the potential that open source has for humanity and the enterprise, you have outstanding results in your academic career, and you are excited to contribute to the open source stack, this is the best way to apply to Canonical. We will work with you to identify teams and projects that would be interesting and a good fit for your skills and motivations. The process is highly competitive, it will require effort and excellence to succeed if you apply here. /p p Most of our engineering teams work from home. We try to align a single team in a single time zone - EMEA (Europe, Middle East and Africa), APAC (Asia Pacific and Indian Ocean), and AMER (North, South and Central Americas). Even though you work from home, we try to ensure you always have colleagues alongside to coach and mentor you, and for the companionship of shared problem solving and pair programming. Larger projects have multiple teams and might span the globe. We work with the open source community and specialize in building teams that work well in the &#39;fishbowl&#39; of open source engineering. This is full time work, five days a week, often solving hard problems with significant responsibility. We don&#39;t generally work weekends and nights and we do enjoy good holidays but we also expect productive and intense engagement Monday to Friday. /p p We bring all our engineering teams together in person twice a year for a deep &#39;sprint&#39; with other teams to stimulate discussion and enable a wide range of career development paths. This is a fantastic way to demonstrate and develop your skill in software, learn about a wide range of technologies, make a meaningful impact to open source, and see some very interesting new cities that you might never otherwise get to visit. /p p If you find the open source stack amazing, and you have been a consistent high-performing student in your school and university, then this will be a challenging and exciting start to your career. /p p strong Location: /strong This is a Globally remote role. /p h3 The role entails /h3 ul li Shaping the roadmap for your product at global sprints every six months /li li Focusing on design and user experience, even for developer tooling and command line apps /li li Writing high quality, resilient and performant code, potentially serving millions of demanding daily users /li li Working towards mastery of key programming languages and Linux system knowledge /li li Engaging with users and the open source community through code reviews and issue trackers /li li Responding to customer issues as a priority, develop an understanding of enterprise requirements /li li Developing skills and awareness of security in software design and implementation /li /ul h3 What we are looking for in you /h3 ul li Exceptional academic track record from both high school and university /li li Undergraduate degree in Computer Science, Business Informatics, Mathematics or another STEM discipline with programming courses /li li Confidence to get started and deliver high quality code in one of Python, Rust, C/C++, Golang, JavaScript or Java /li li Experience with Ubuntu or another Linux distribution /li li Track record of going above-and-beyond expectations to achieve outstanding results /li li Result-oriented and organized, with the drive to meet commitments /li li Personal projects in technology and software engineering beyond the curriculum /li li Professional written and spoken English /li li Excellent interpersonal skills, curiosity, flexibility, and accountability /li li Personal responsibility and accountability /li li Thoughtfulness, self-awareness and the ability to reflect and develop /li li Ability to travel internationally twice a year for company events up to two weeks long /li /ul h3 Nice-to-have skills /h3 ul li Upstream open source contributions /li li Packaging and Linux distribution contributions - Debian, Fedora, Arch, Nix or another /li li Leadership and organization skills /li li Presentation and writing skills /li li Business and commercial interests /li /ul h3 What we offer colleagues /h3 p We consider geographical location, experience, and performance in shaping compensation worldwide. We assess performance and revisit compensation twice annually to ensure we recognize outstanding colleagues. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. /p ul li Distributed work environment with twice-yearly team sprints in person. /li li Personal learning and development budget of USD 2,000 per year. /li li Bi-annual compensation review. /li li Company recognition rewards. /li li 40 days annual leave per annum, including public holidays and our All Company holiday periods. /li li Maternity and paternity leave. /li li Team Member Assistance Program amp; Wellness Platform. /li li Opportunity to travel to new locations to meet colleagues, with Prio",
    "department": "Engineering Fast Track",
    "veto": null,
@@ -605,7 +604,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 31,
+   "age_days": 0,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -621,10 +620,10 @@
    "company": "Canonical",
    "company_tier": "global",
    "portal": "greenhouse",
-   "id": "8a20d9a2c4c4ffb6",
-   "first_seen": "2026-11-17T12:11:40.940561+00:00",
-   "is_new": false,
-   "days_listed": 30
+   "id": "98070b8e75d11854",
+   "first_seen": "2026-12-19T09:29:26.796618+00:00",
+   "is_new": true,
+   "days_listed": 0
   },
   {
    "title": "Junior Ubuntu Software Engineer",
@@ -639,9 +638,9 @@
     "rust"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -675,9 +674,9 @@
     "rust"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Apac)",
    "experience_bucket": 1,
@@ -714,9 +713,9 @@
     "php"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -738,35 +737,6 @@
    "days_listed": 102
   },
   {
-   "title": "Backend Engineer - Python",
-   "location": "Remote - India",
-   "url": "https://www.axelerant.com/careers/backend-engineer-python-remote-india",
-   "posted_at": "Open now",
-   "description": "",
-   "department": "RemoteFull-time",
-   "veto": null,
-   "skill_gaps": [],
-   "flags": [],
-   "age_days": null,
-   "location_tier": 0,
-   "location_label": "Remote (India)",
-   "experience_bucket": 1,
-   "experience_note": "Years not stated",
-   "salary_lpa": null,
-   "match_score": 31,
-   "match_hits": [
-    "backend engineer",
-    "python"
-   ],
-   "company": "Axelerant",
-   "company_tier": "global",
-   "portal": "custom",
-   "id": "330b83453282e8ec",
-   "first_seen": "2026-11-16T12:00:51.804676+00:00",
-   "is_new": false,
-   "days_listed": 31
-  },
-  {
    "title": "Software Engineer - Solutions Engineering",
    "location": "Home based - Worldwide",
    "url": "https://job-boards.greenhouse.io/canonical/jobs/3290946",
@@ -778,7 +748,7 @@
     "golang"
    ],
    "flags": [],
-   "age_days": 37,
+   "age_days": 38,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -811,9 +781,9 @@
     "rust"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -845,9 +815,9 @@
     "golang"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -880,9 +850,9 @@
     "cassandra"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -890,8 +860,8 @@
    "salary_lpa": null,
    "match_score": 25,
    "match_hits": [
-    "postgresql",
     "kubernetes",
+    "postgresql",
     "mongodb",
     "python",
     "kafka",
@@ -917,7 +887,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 2,
+   "age_days": 3,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 1,
@@ -935,7 +905,7 @@
    "id": "1de31147d8c6dd6a",
    "first_seen": "2026-12-15T23:31:43.347369+00:00",
    "is_new": false,
-   "days_listed": 2
+   "days_listed": 3
   },
   {
    "title": "Staff Software Engineer, Security Platform",
@@ -950,7 +920,7 @@
     "java"
    ],
    "flags": [],
-   "age_days": 9,
+   "age_days": 10,
    "location_tier": 0,
    "location_label": "Remote (India)",
    "experience_bucket": 2,
@@ -978,7 +948,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 25,
+   "age_days": 26,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 2,
@@ -1013,9 +983,9 @@
     "cassandra"
    ],
    "flags": [
-    "posted 134 days ago"
+    "posted 135 days ago"
    ],
-   "age_days": 134,
+   "age_days": 135,
    "location_tier": 0,
    "location_label": "Remote (Worldwide)",
    "experience_bucket": 2,
@@ -1023,8 +993,8 @@
    "salary_lpa": null,
    "match_score": 25,
    "match_hits": [
-    "postgresql",
     "kubernetes",
+    "postgresql",
     "mongodb",
     "python",
     "kafka",
@@ -1041,7 +1011,7 @@
    "days_listed": 102
   },
   {
-   "title": "AI Engineer And Reseracher",
+   "title": "AI Engineer And Researcher",
    "location": "Noida, Uttar Pradesh",
    "url": "https://appinventiv.com/careers/ai-engineer-and-researcher",
    "posted_at": null,
@@ -1066,7 +1036,42 @@
    "id": "dc8acc777c2d26bb",
    "first_seen": "2026-12-16T14:40:08.320957+00:00",
    "is_new": false,
-   "days_listed": 1
+   "days_listed": 2
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6301629004",
+   "posted_at": "2026-12-18T15:43:22-05:00",
+   "description": "div class= content-intro h1 span style= font-family: helvetica, arial, sans-serif; strong span style= font-size: 24pt; About Turing /span /strong /span /h1 p span id= m_-1033525666082252048m_-8288224233410703305gmail-docs-internal-guid-39386146-7fff-394b-7c89-9e58d80485b6 Turing\u2019s mission is to accelerate superintelligence to drive real economic progress. Headquartered in San Francisco, Turing works with frontier AI labs to generate high-quality datasets, reinforcement learning environments, and frontier research benchmarks that improve model capabilities in software engineering, enterprise knowledge work, and advanced STEM reasoning. In software engineering, Turing is the largest and longest-running data provider in the category. Turing also works with Fortune 500 enterprises across financial services, life sciences, healthcare, retail, automotive, and CPG to build and deploy end-to-end agentic AI systems inside mission-critical workflows. By operating on both sides, Turing closes the loop between frontier research and enterprise deployment, turning real-world deployment signals into better data, evaluations, and more capable models. Learn more at a href= http://www.turing.com/ target= _blank data-saferedirecturl= https://www.google.com/url?q=http://www.turing.com amp;source=gmail amp;ust=1788032823652000 amp;usg=AOvVaw2LLfe9HeuAcQz5ewoGP-0C www.turing.com /a . nbsp; /span /p div nbsp; /div /div p strong Role: /strong Staff Forward Deployed Engineer br strong Location: /strong Gurugram, India br strong Experience Level: /strong 8+ years br strong Work Model: /strong Hybrid, 3 days per week in office /p h2 Why Join Enterprise AI? /h2 p Enterprise AI is a distinct business unit within Turing, operating with the speed, focus, and ownership of a rapidly scaling startup. When it comes to applied AI in the workplace, you\u2019ll define the frontier by building beyond it. /p p You\u2019ll join the initial team of Forward-Deployed Engineers, shaping how we work while solving enterprise-grade problems for the world\u2019s leading enterprises. As a Forward-Deployed AI Engineer, you\u2019ll own outcomes end to end\u2014from identifying high-value customer problems and shaping architecture to building production systems and working directly with senior client leaders. /p p You\u2019ll develop generative AI solutions in the real world, driving measurable impact and return on investment within large institutions. Enterprise AI is intense, intellectually challenging work. It won\u2019t be for everyone, but it may be strong exactly the challenge you\u2019re looking for. /strong /p h2 As a Forward-Deployed Engineer, You Will /h2 h3 Find the Problem Worth Solving /h3 p Work directly with customers to navigate ambiguity, uncover high-value opportunities, challenge assumptions, and translate complex business needs into clear technical direction. This requires curiosity and business acumen as you discover business workflows and jointly define the outcomes an AI solution should drive. /p h3 Build Beyond the Frontier /h3 p Architect and build production AI systems, from multi-agent workflows, orchestration, tool use, context engineering, memory and state, and retrieval-augmented generation (RAG) to the APIs, data pipelines, integrations, and distributed systems that make them reliable at scale. /p h3 Own the Outcome /h3 p You won\u2019t simply be given a list of responsibilities\u2014you\u2019ll have the authority to own the outcome for your client and make a real-world impact through your work. You\u2019ll lead solutions from discovery through deployment and measurable impact while staying hands-on and owning evaluation, observability, security, reliability, latency, scalability, and cost. /p h2 The Anti-Sell /h2 p strong High ownership and intensity: /strong This role requires exceptional ownership and accountability. You\u2019ll work with clients who have uncompromising expectations for quality, making this a demanding environment\u2014and an ideal proving ground for people who seek difficult, high-impact challenges. /p p strong Client-first and hybrid: /strong This role is based in Gurugram and requires working from the office three days per week. Candidates must currently be based within commuting distance of this city. Relocation assistance is not available. /p p strong You\u2019ll help write the playbook: /strong Enterprise AI operates like a startup. You may not always have an established process or playbook because you\u2019ll be expected to apply your expertise, judgment, and technical depth to create one. /p h2 Our Forward-Deployed Engineers Typically Have /h2 p strong Deep production engineering experience: /strong Typically 8+ years building and operating sophisticated software systems, with expertise in Python, backend systems, APIs, databases, distributed systems, system design, and cloud infrastructure. /p p strong Hands-on agentic AI experience: /strong Experience building production LLM and agent systems using orchestration, tool use, context engineering, memory and state, retrieval, and multistep workflows. /p p strong Strong retrieval depth: /strong Experience building and improving production retrieval systems, with a practical understanding of embeddings, vector and hybrid search, reranking, evaluation, and diagnosing retrieval quality. /p p strong End-to-end systems ownership: /strong A track record of taking complex systems from architecture through deployment and scale, with a practical understanding of evaluation, observability, reliability, security, guardrails, latency, scalability, and cost. /p p strong Exceptional customer and technical leadership: /strong The ability to enter unfamiliar environments, earn trust quickly, navigate ambiguity, challenge assumptions constructively, and communicate effectively with senior engineers and business executives. /p p strong Client-ready communication: /strong The ability to explain technical concepts clearly, navigate ambiguity, work with stakeholders, and remain calm under pressure. /p p nbsp; /p div class= content-co",
+   "department": "Enterprise AI",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": 0,
+   "location_tier": 3,
+   "location_label": "Gurugram",
+   "experience_bucket": 2,
+   "experience_note": "8+ yrs",
+   "salary_lpa": null,
+   "match_score": 56,
+   "match_hits": [
+    "forward deployed",
+    "multi-agent",
+    "evaluation",
+    "embeddings",
+    "guardrails",
+    "python",
+    "vector",
+    "rag"
+   ],
+   "company": "Turing",
+   "company_tier": "global",
+   "portal": "greenhouse",
+   "id": "ebfc628e21ec49f2",
+   "first_seen": "2026-12-19T09:29:26.796618+00:00",
+   "is_new": true,
+   "days_listed": 0
   },
   {
    "title": "Research Engineer",
@@ -1078,7 +1083,7 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [],
-   "age_days": 27,
+   "age_days": 28,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 0,
@@ -1099,13 +1104,13 @@
    "id": "6dad380211ba1896",
    "first_seen": "2026-11-21T11:29:47.445560+00:00",
    "is_new": false,
-   "days_listed": 26
+   "days_listed": 27
   },
   {
    "title": "Threat Research Engineer",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
-   "posted_at": "2026-12-03T06:36:18-05:00",
+   "posted_at": "2026-12-18T16:06:59-05:00",
    "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div div id= message-list_1790846969.120739 div div div div div div div div div div div An overview of this role /div div br As an Threat Research Engineer at GitLab, you&#39;ll research emerging security threats and turn your findings into protection for GitLab customers. You&#39;ll investigate new attack surfaces, including AI coding agents, agent plugins, and package ecosystems, and build systems that help detect threats and improve vulnerability advisories. br This is a full-stack role: you&#39;ll take an idea from the first research question to a working proof of concept, deploy it, and analyze the results yourself. Artificial intelligence (AI) is central to how we work. You&#39;ll use AI tools daily and build agentic workflows for research, analysis, and detection. br br What you&#39;ll do /div ul li Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems. /li li Find and responsibly disclose vulnerabilities in open source projects and developer tools. /li li Analyze software supply chain incidents and events. /li li Build AI-powered workflows and agents that automate research, analysis, and detection. /li li Build and maintain the cloud-based systems behind our detection and advisory work. /li li Improve the quality and coverage of our vulnerability and malware advisories. /li li Write up your findings as blog posts and present them at conferences. /li li span data-sheets-root= 1 Take part in on-call or operational support where your team\u2019s ownership model requires it. /span /li /ul div What you&#39;ll bring /div ul li Hands-on security experience in research, malware analysis, penetration testing, or security tooling, with an understanding of package ecosystems and software supply chain attacks. /li li Both a developer mindset and an adversarial mindset: you can build systems and think about how to break them. /li li Demonstrated experience using AI in real work, such as building with large language model (LLM) application programming interfaces (APIs) or agent frameworks like LangChain, LangGraph, or agent software development kits (SDKs). /li li Strong programming skills in Go or Python, with good software engineering practices, including testing, code review, continuous integration and continuous delivery (CI/CD), and writing maintainable code. /li li Experience deploying and running production services on a public cloud. /li li The ability to map attack vectors, explain trade-offs, and use data to move experiments forward, balancing quality, speed, and customer outcomes. /li li Clear writing for engineers and a general audience, and keeping up with security and AI industry trends. /li li Helpful, but not required: Google Cloud Platform (GCP); Common Vulnerabilities and Exposures (CVE) entries or published findings; research on AI agents, LLM applications, or Model Context Protocol (MCP) servers; blogs, talks, or open source security tools; Terraform or OpenTofu; databases or data pipelines at scale; reverse engineering. /li li You don&#39;t need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough. /li /ul div About the team br We&#39;re the Threat Research group. We maintain the GitLab Advisory Database, which powers GitLab&#39;s dependency scanning, and publish our findings on the Security Labs blog. br Our work includes research on the Shai-Hulud npm worm and a critical remote code execution (RCE) vulnerability in Serena, a popular MCP coding agent. /div /div /div /div /div /div /div /div /div /div /div /div div div id= message-list_1791138600000.D0C5GUG3LB0 /div /div div class= content-conclusion h4 strong How GitLab Supports Full-Time Employees /strong /h4 ul li a href= https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ Benefits to support your health, finances, and well-being /a /li li a href= https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto Flexible Paid Time Off nbsp; /a /li li a href= https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/ Team Member Resource Groups /a /li li a href= https://handbook.gitlab.com/handbook/total-rewards/stock-options/ Equity Compensation amp; Employee Stock Purchase Plan /a /li li a href= https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/ Growth and Development Fund /a /li li a href= https://about.gitlab.com/hand",
    "department": "Sec Engineering",
    "veto": null,
@@ -1115,7 +1120,7 @@
     "gcp"
    ],
    "flags": [],
-   "age_days": 14,
+   "age_days": 0,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1136,7 +1141,7 @@
    "id": "231985c5bc357943",
    "first_seen": "2026-12-04T04:38:16.556808+00:00",
    "is_new": false,
-   "days_listed": 14
+   "days_listed": 15
   },
   {
    "title": "Data Scientist III (Team- Valmo)",
@@ -1169,7 +1174,35 @@
    "id": "f2d993091a5cccd2",
    "first_seen": "2026-10-13T10:50:06.367836+00:00",
    "is_new": false,
-   "days_listed": 65
+   "days_listed": 66
+  },
+  {
+   "title": "Applied Scientist II",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/swiggy/postings/6000000001662737",
+   "posted_at": "2026-12-18T11:20:48.049000+00:00",
+   "description": "",
+   "department": "",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": 0,
+   "location_tier": 4,
+   "location_label": "Bengaluru",
+   "experience_bucket": 1,
+   "experience_note": "Years not stated",
+   "salary_lpa": null,
+   "match_score": 35,
+   "match_hits": [
+    "applied scientist"
+   ],
+   "company": "Swiggy",
+   "company_tier": "india",
+   "portal": "smartrecruiters",
+   "id": "7d7233cfad4e527d",
+   "first_seen": "2026-12-19T09:29:26.796618+00:00",
+   "is_new": true,
+   "days_listed": 0
   },
   {
    "title": "Data Scientist III",
@@ -1181,9 +1214,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 1134 days ago"
+    "posted 1135 days ago"
    ],
-   "age_days": 1134,
+   "age_days": 1135,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 1,
@@ -1211,9 +1244,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 3094 days ago"
+    "posted 3095 days ago"
    ],
-   "age_days": 3094,
+   "age_days": 3095,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 1,
@@ -1232,41 +1265,6 @@
    "days_listed": 102
   },
   {
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-   "posted_at": "2026-11-03T17:51:25-05:00",
-   "description": "div class= content-intro h1 span style= font-family: helvetica, arial, sans-serif; strong span style= font-size: 24pt; About Turing /span /strong /span /h1 p span id= m_-1033525666082252048m_-8288224233410703305gmail-docs-internal-guid-39386146-7fff-394b-7c89-9e58d80485b6 Turing\u2019s mission is to accelerate superintelligence to drive real economic progress. Headquartered in San Francisco, Turing works with frontier AI labs to generate high-quality datasets, reinforcement learning environments, and frontier research benchmarks that improve model capabilities in software engineering, enterprise knowledge work, and advanced STEM reasoning. In software engineering, Turing is the largest and longest-running data provider in the category. Turing also works with Fortune 500 enterprises across financial services, life sciences, healthcare, retail, automotive, and CPG to build and deploy end-to-end agentic AI systems inside mission-critical workflows. By operating on both sides, Turing closes the loop between frontier research and enterprise deployment, turning real-world deployment signals into better data, evaluations, and more capable models. Learn more at a href= http://www.turing.com/ target= _blank data-saferedirecturl= https://www.google.com/url?q=http://www.turing.com amp;source=gmail amp;ust=1788032823652000 amp;usg=AOvVaw2LLfe9HeuAcQz5ewoGP-0C www.turing.com /a . nbsp; /span /p div nbsp; /div /div p strong Role: /strong Forward-Deployed AI Engineer \u2014 Enterprise AI br strong Location: /strong Bengaluru, India br strong Experience Level: /strong 8+ years br strong Work Model: /strong Hybrid, 3 days per week in office /p h2 Why Join Enterprise AI? /h2 p Enterprise AI is a distinct business unit within Turing, operating with the speed, focus, and ownership of a rapidly scaling startup. When it comes to applied AI in the workplace, you\u2019ll define the frontier by building beyond it. /p p You\u2019ll join the initial team of Forward-Deployed Engineers, shaping how we work while solving enterprise-grade problems for the world\u2019s leading enterprises. As a Forward-Deployed AI Engineer, you\u2019ll own outcomes end to end\u2014from identifying high-value customer problems and shaping architecture to building production systems and working directly with senior client leaders. /p p You\u2019ll develop generative AI solutions in the real world, driving measurable impact and return on investment within large institutions. Enterprise AI is intense, intellectually challenging work. It won\u2019t be for everyone, but it may be strong exactly the challenge you\u2019re looking for. /strong /p h2 As a Forward-Deployed Engineer, You Will /h2 h3 Find the Problem Worth Solving /h3 p Work directly with customers to navigate ambiguity, uncover high-value opportunities, challenge assumptions, and translate complex business needs into clear technical direction. This requires curiosity and business acumen as you discover business workflows and jointly define the outcomes an AI solution should drive. /p h3 Build Beyond the Frontier /h3 p Architect and build production AI systems, from multi-agent workflows, orchestration, tool use, context engineering, memory and state, and retrieval-augmented generation (RAG) to the APIs, data pipelines, integrations, and distributed systems that make them reliable at scale. /p h3 Own the Outcome /h3 p You won\u2019t simply be given a list of responsibilities\u2014you\u2019ll have the authority to own the outcome for your client and make a real-world impact through your work. You\u2019ll lead solutions from discovery through deployment and measurable impact while staying hands-on and owning evaluation, observability, security, reliability, latency, scalability, and cost. /p h2 The Anti-Sell /h2 p strong High ownership and intensity: /strong This role requires exceptional ownership and accountability. You\u2019ll work with clients who have uncompromising expectations for quality, making this a demanding environment\u2014and an ideal proving ground for people who seek difficult, high-impact challenges. /p p strong Client-first and hybrid: /strong This role is based in Bengaluru or Hyderabad and requires working from the office three days per week. Candidates must currently be based in one of these two cities. Relocation assistance is not available. /p p strong You\u2019ll help write the playbook: /strong Enterprise AI operates like a startup. You may not always have an established process or playbook because you\u2019ll be expected to apply your expertise, judgment, and technical depth to create one. /p h2 Our Forward-Deployed Engineers Typically Have /h2 p strong Deep production engineering experience: /strong Typically 8+ years building and operating sophisticated software systems, with expertise in Python, backend systems, APIs, databases, distributed systems, system design, and cloud infrastructure. /p p strong Hands-on agentic AI experience: /strong Experience building production LLM and agent systems using orchestration, tool use, context engineering, memory and state, retrieval, and multistep workflows. /p p strong Strong retrieval depth: /strong Experience building and improving production retrieval systems, with a practical understanding of embeddings, vector and hybrid search, reranking, evaluation, and diagnosing retrieval quality. /p p strong End-to-end systems ownership: /strong A track record of taking complex systems from architecture through deployment and scale, with a practical understanding of evaluation, observability, reliability, security, guardrails, latency, scalability, and cost. /p p strong Exceptional customer and technical leadership: /strong The ability to enter unfamiliar environments, earn trust quickly, navigate ambiguity, challenge assumptions constructively, and communicate effectively with senior engineers and business executives. /p p strong Client-ready communication: /strong The ability to explain technical concepts clearly, navigate ambiguity, work with stakeholders, and remain calm under pressure. /p p nbsp; /p div c",
-   "department": "Enterprise AI",
-   "veto": null,
-   "skill_gaps": [],
-   "flags": [],
-   "age_days": 44,
-   "location_tier": 4,
-   "location_label": "Bengaluru",
-   "experience_bucket": 2,
-   "experience_note": "8+ yrs",
-   "salary_lpa": null,
-   "match_score": 66,
-   "match_hits": [
-    "ai engineer",
-    "multi-agent",
-    "embeddings",
-    "guardrails",
-    "evaluation",
-    "vector",
-    "python",
-    "rag"
-   ],
-   "company": "Turing",
-   "company_tier": "global",
-   "portal": "greenhouse",
-   "id": "4bc261e756fa0fc6",
-   "first_seen": "2026-09-25T08:59:06.248875+00:00",
-   "is_new": false,
-   "days_listed": 84
-  },
-  {
    "title": "Lead Gen-AI Engineer",
    "location": "Bengaluru",
    "url": "https://job-boards.greenhouse.io/equalexperts/jobs/8538926002",
@@ -1276,9 +1274,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 79 days ago"
+    "posted 80 days ago"
    ],
-   "age_days": 79,
+   "age_days": 80,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1302,6 +1300,41 @@
    "days_listed": 102
   },
   {
+   "title": "Forward Deployed Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+   "posted_at": "2026-12-18T15:43:51-05:00",
+   "description": "div class= content-intro h1 span style= font-family: helvetica, arial, sans-serif; strong span style= font-size: 24pt; About Turing /span /strong /span /h1 p span id= m_-1033525666082252048m_-8288224233410703305gmail-docs-internal-guid-39386146-7fff-394b-7c89-9e58d80485b6 Turing\u2019s mission is to accelerate superintelligence to drive real economic progress. Headquartered in San Francisco, Turing works with frontier AI labs to generate high-quality datasets, reinforcement learning environments, and frontier research benchmarks that improve model capabilities in software engineering, enterprise knowledge work, and advanced STEM reasoning. In software engineering, Turing is the largest and longest-running data provider in the category. Turing also works with Fortune 500 enterprises across financial services, life sciences, healthcare, retail, automotive, and CPG to build and deploy end-to-end agentic AI systems inside mission-critical workflows. By operating on both sides, Turing closes the loop between frontier research and enterprise deployment, turning real-world deployment signals into better data, evaluations, and more capable models. Learn more at a href= http://www.turing.com/ target= _blank data-saferedirecturl= https://www.google.com/url?q=http://www.turing.com amp;source=gmail amp;ust=1788032823652000 amp;usg=AOvVaw2LLfe9HeuAcQz5ewoGP-0C www.turing.com /a . nbsp; /span /p div nbsp; /div /div p strong Role: /strong Forward Deployed Engineer nbsp; br strong Location: /strong Bengaluru, India br strong Experience Level: /strong 8+ years br strong Work Model: /strong Hybrid, 3 days per week in office /p h2 Why Join Enterprise AI? /h2 p Enterprise AI is a distinct business unit within Turing, operating with the speed, focus, and ownership of a rapidly scaling startup. When it comes to applied AI in the workplace, you\u2019ll define the frontier by building beyond it. /p p You\u2019ll join the initial team of Forward-Deployed Engineers, shaping how we work while solving enterprise-grade problems for the world\u2019s leading enterprises. As a Forward-Deployed AI Engineer, you\u2019ll own outcomes end to end\u2014from identifying high-value customer problems and shaping architecture to building production systems and working directly with senior client leaders. /p p You\u2019ll develop generative AI solutions in the real world, driving measurable impact and return on investment within large institutions. Enterprise AI is intense, intellectually challenging work. It won\u2019t be for everyone, but it may be strong exactly the challenge you\u2019re looking for. /strong /p h2 As a Forward-Deployed Engineer, You Will /h2 h3 Find the Problem Worth Solving /h3 p Work directly with customers to navigate ambiguity, uncover high-value opportunities, challenge assumptions, and translate complex business needs into clear technical direction. This requires curiosity and business acumen as you discover business workflows and jointly define the outcomes an AI solution should drive. /p h3 Build Beyond the Frontier /h3 p Architect and build production AI systems, from multi-agent workflows, orchestration, tool use, context engineering, memory and state, and retrieval-augmented generation (RAG) to the APIs, data pipelines, integrations, and distributed systems that make them reliable at scale. /p h3 Own the Outcome /h3 p You won\u2019t simply be given a list of responsibilities\u2014you\u2019ll have the authority to own the outcome for your client and make a real-world impact through your work. You\u2019ll lead solutions from discovery through deployment and measurable impact while staying hands-on and owning evaluation, observability, security, reliability, latency, scalability, and cost. /p h2 The Anti-Sell /h2 p strong High ownership and intensity: /strong This role requires exceptional ownership and accountability. You\u2019ll work with clients who have uncompromising expectations for quality, making this a demanding environment\u2014and an ideal proving ground for people who seek difficult, high-impact challenges. /p p strong Client-first and hybrid: /strong This role is based in Bengaluru or Hyderabad and requires working from the office three days per week. Candidates must currently be based in one of these two cities. Relocation assistance is not available. /p p strong You\u2019ll help write the playbook: /strong Enterprise AI operates like a startup. You may not always have an established process or playbook because you\u2019ll be expected to apply your expertise, judgment, and technical depth to create one. /p h2 Our Forward-Deployed Engineers Typically Have /h2 p strong Deep production engineering experience: /strong Typically 8+ years building and operating sophisticated software systems, with expertise in Python, backend systems, APIs, databases, distributed systems, system design, and cloud infrastructure. /p p strong Hands-on agentic AI experience: /strong Experience building production LLM and agent systems using orchestration, tool use, context engineering, memory and state, retrieval, and multistep workflows. /p p strong Strong retrieval depth: /strong Experience building and improving production retrieval systems, with a practical understanding of embeddings, vector and hybrid search, reranking, evaluation, and diagnosing retrieval quality. /p p strong End-to-end systems ownership: /strong A track record of taking complex systems from architecture through deployment and scale, with a practical understanding of evaluation, observability, reliability, security, guardrails, latency, scalability, and cost. /p p strong Exceptional customer and technical leadership: /strong The ability to enter unfamiliar environments, earn trust quickly, navigate ambiguity, challenge assumptions constructively, and communicate effectively with senior engineers and business executives. /p p strong Client-ready communication: /strong The ability to explain technical concepts clearly, navigate ambiguity, work with stakeholders, and remain calm under pressure. /p p nbsp; /p div class= content",
+   "department": "Enterprise AI",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": 0,
+   "location_tier": 4,
+   "location_label": "Bengaluru",
+   "experience_bucket": 2,
+   "experience_note": "8+ yrs",
+   "salary_lpa": null,
+   "match_score": 56,
+   "match_hits": [
+    "forward deployed",
+    "multi-agent",
+    "evaluation",
+    "embeddings",
+    "guardrails",
+    "python",
+    "vector",
+    "rag"
+   ],
+   "company": "Turing",
+   "company_tier": "global",
+   "portal": "greenhouse",
+   "id": "4bc261e756fa0fc6",
+   "first_seen": "2026-09-25T08:59:06.248875+00:00",
+   "is_new": false,
+   "days_listed": 85
+  },
+  {
    "title": "Field Chief Technology Officer (Field CTO)",
    "location": "Remote - Bengaluru, India ",
    "url": "https://job-boards.greenhouse.io/minio/jobs/5380066008",
@@ -1314,7 +1347,7 @@
     "ray"
    ],
    "flags": [],
-   "age_days": 34,
+   "age_days": 35,
    "location_tier": 4,
    "location_label": "Bengaluru / Remote",
    "experience_bucket": 2,
@@ -1353,9 +1386,9 @@
     "clickhouse"
    ],
    "flags": [
-    "posted 55 days ago"
+    "posted 56 days ago"
    ],
-   "age_days": 55,
+   "age_days": 56,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1364,9 +1397,9 @@
    "match_score": 45,
    "match_hits": [
     "software engineer",
-    "guardrails",
     "kubernetes",
     "evaluation",
+    "guardrails",
     "ci/cd",
     "edge",
     "aws"
@@ -1377,13 +1410,13 @@
    "id": "f538d87d72170116",
    "first_seen": "2026-10-08T10:47:21.919462+00:00",
    "is_new": false,
-   "days_listed": 70
+   "days_listed": 71
   },
   {
    "title": "Sr. Backend Engineer",
    "location": "India",
    "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
-   "posted_at": "2026-12-02T23:11:51.863000+00:00",
+   "posted_at": "2026-12-18T22:34:23.061000+00:00",
    "description": "AI at Zapier At Zapier , we build and use automation every day to make work more efficient, creative, and human. So if you\u2019re using AI tools while applying here - that\u2019s great! We just ask that you use them responsibly and transparently . Check out our guidance on How to Collaborate with AI During Zapier\u2019s Hiring Process , including how to use AI tools like ChatGPT, Claude, Gemini, or others during our hiring process - and when not to. Job Posted: December 2, 2026 Location: Remote, anywhere in India Hours: India time zone, with at least two days a week of overlap with US partners Hi there! Zapier is growing, and the way we build software is changing with it. We're expanding what we can do for enterprise teams, using AI in how we build every day. Zapier is where AI agents get real work done. Our MCP server connects Claude, ChatGPT and Cursor to 9,000+ apps, and Next Gen Zaps (in early access) turn what you build there into automation that runs on its own, recovers when a step breaks, and gets cheaper over time. Join us to build it, using AI every day. We're hiring a Senior Software Engineer to join our Platform Experience team. Platform Experience is part of ZIP (Zapier Internal Platforms), the group that builds the foundations everyone else at Zapier builds on: how services get created, tested, deployed, watched and fixed. Think of it as building the roads, so product teams can focus on where they're going. Our team, a small one based in India, owns Zapier's Internal Developer Platform: the tools, templates and automations that 200+ Zapier engineers use every day to build, ship and run services. Those engineers are our customers. A few ideas shape how we work: A paved road, not a mandate. Our recommended way should be so smooth that teams choose it, and they can step off it when they have a good reason. Reliability and observability by default. They're built in from the start, not added after the first incident. Everything as code. Configuration and infrastructure live in version control, so every change can be reviewed. Do you build systems and services with a platform mindset and go deep into the infrastructure when needed? Do you want to improve the developer experience at Zapier by making the right way the easy way? Then keep reading. What you'll do You'll own problems, not just tasks, and on a small team spread across time zones you'll often be the technical lead in the room. Build and run the backend behind our self-service platform. You'll design, build and run the services, APIs and automations that let engineers create and ship services without filing a ticket. Most of your time goes to shipping production code. Our stack includes OpsLevel, GitLab CI, ArgoCD, Helm, Kubernetes, Terraform and Grafana. Experience with any of them helps, and comparable tools count too. Take problems from half-defined to adopted. You'll own a project from the first conversation through rollout, spot risks early, and make sure the work is really done: tested, observable and ready for production. If the evidence says stop, you'll say so, even on your own work. Set technical direction. You'll lead design for your projects, write clear design docs, and weigh performance, cost and developer experience. That includes holding the line when AI-generated code pulls toward patterns we're moving away from. Experience building testing and guardrails for AI-assisted codebases is a plus. Work with your customers, and across engineering. You'll talk directly with the engineers who use the platform, track adoption and support volume against a baseline, and partner with teams like Infrastructure, Cloud and Security. When a problem reaches beyond our team, you'll build the case and drive the outcome. Raise the bar. You'll collaborate across the senior engineers of your zone, review code and designs, coach more junior engineers, build patterns other engineers reuse, and set testing and architecture standards for your area. You'll also share what works in AI-assisted development, like shared configuration and team workflows. Keep it reliable. You'll join the on-call rotation, help triage incidents and support requests, and see postmortem follow-ups through. You'll design for day two from the start. About you You've built and run production backend systems. You've typically spent 8+ years building and running backend systems and APIs, ideally in TypeScript, Node.js or Python. Years are a rough guide; the scope you've owned tells us more. You're comfortable around the application. You have good exposure to the stack around it, such as Kubernetes, Helm, ArgoCD, GitLab CI, Terraform, Vault and Grafana Cloud. Comparable tools count too. A few things are a plus. Experience with OpsLevel or similar Internal Developer Platforms, and with OpenTelemetry (Grafana Telemetry would be a big plus). You listen to the people you build for. Our users are engineers, and the platform only wins if it's the easiest path for them. You talk to the engineers who use your work and let them change your plans. Time on an internal developer platform or developer experience team is a plus. You do well when things are loosely defined. The team is early in this chapter, so there's real room to shape how things work. Some of your best work will start as a question or a rough idea from another engineer, and you'll turn it into something that works. You've done this before, in a space with little process and loose requirements, and made it work. Being the first or only owner of a system, or working in a high-growth, distributed and async-first environment, will have prepared you well. You own the outcome, not just the task. A platform nobody adopts hasn't done its job, which is why we measure adoption. You take responsibility from defining the problem through production and adoption, and you keep people posted along the way. You've also debugged complex systems, improved reliability, and taken part in on-call or incident response. You hold a position, an \u20b964,10,100 \u2013 \u20b996,15,100 \u2022 Offers Equity \u2022 Offers Bonus",
    "department": "Engineering",
    "veto": null,
@@ -1392,7 +1425,7 @@
     "terraform"
    ],
    "flags": [],
-   "age_days": 15,
+   "age_days": 0,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1401,9 +1434,9 @@
    "match_score": 42,
    "match_hits": [
     "backend engineer",
+    "kubernetes",
     "guardrails",
     "typescript",
-    "kubernetes",
     "telemetry",
     "python"
    ],
@@ -1413,7 +1446,7 @@
    "id": "b6c10ce5dc0e4170",
    "first_seen": "2026-12-03T02:45:13.094855+00:00",
    "is_new": false,
-   "days_listed": 15
+   "days_listed": 16
   },
   {
    "title": "Senior Data Engineer",
@@ -1429,9 +1462,9 @@
     "gcp"
    ],
    "flags": [
-    "posted 309 days ago"
+    "posted 310 days ago"
    ],
-   "age_days": 309,
+   "age_days": 310,
    "location_tier": 4,
    "location_label": "India",
    "experience_bucket": 2,
@@ -1454,6 +1487,34 @@
    "days_listed": 102
   },
   {
+   "title": "Staff Data Scientist",
+   "location": "Bengaluru, in",
+   "url": "https://jobs.smartrecruiters.com/swiggy/postings/6000000001662731",
+   "posted_at": "2026-12-18T11:20:02.763000+00:00",
+   "description": "",
+   "department": "",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [],
+   "age_days": 0,
+   "location_tier": 4,
+   "location_label": "Bengaluru",
+   "experience_bucket": 2,
+   "experience_note": "Senior title",
+   "salary_lpa": null,
+   "match_score": 35,
+   "match_hits": [
+    "data scientist"
+   ],
+   "company": "Swiggy",
+   "company_tier": "india",
+   "portal": "smartrecruiters",
+   "id": "bb2a517c93714f85",
+   "first_seen": "2026-12-19T09:29:26.796618+00:00",
+   "is_new": true,
+   "days_listed": 0
+  },
+  {
    "title": "Field Architect ",
    "location": "Remote - Bengaluru, India ",
    "url": "https://job-boards.greenhouse.io/minio/jobs/5371697008",
@@ -1465,7 +1526,7 @@
     "databricks"
    ],
    "flags": [],
-   "age_days": 34,
+   "age_days": 35,
    "location_tier": 4,
    "location_label": "Bengaluru / Remote",
    "experience_bucket": 2,
@@ -1504,9 +1565,9 @@
     "terraform"
    ],
    "flags": [
-    "posted 284 days ago"
+    "posted 285 days ago"
    ],
-   "age_days": 284,
+   "age_days": 285,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1516,8 +1577,8 @@
    "match_hits": [
     "kubernetes",
     "real-time",
-    "docker",
     "python",
+    "docker",
     "ci/cd",
     "edge",
     "aws"
@@ -1528,13 +1589,13 @@
    "id": "48b4f9ba103b81a2",
    "first_seen": "2026-11-13T11:17:43.006964+00:00",
    "is_new": false,
-   "days_listed": 34
+   "days_listed": 35
   },
   {
    "title": "Staff Software Engineer, Security Platform: Authentication",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
-   "posted_at": "2026-12-18T03:36:37-05:00",
+   "posted_at": "2026-12-18T16:06:59-05:00",
    "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h2 An overview of this role /h2 p As a Staff Software Engineer on GitLab&#39;s Authentication team, you&#39;ll be the technical lead for how every user, application, token, and automated agent proves who it is on GitLab.com, Self-Managed, and Dedicated. /p p We&#39;re an OAuth 2.0 and OpenID Connect (OIDC) provider for millions of users. We also accept identity from enterprise identity providers through Security Assertion Markup Language (SAML) and Lightweight Directory Access Protocol (LDAP). Behind that sit more than ten token types and several session methods that grew inside the Ruby on Rails monolith. You&#39;ll help us move this work onto GATE, GitLab&#39;s new authentication and authorization platform. GATE exchanges external credentials for short-lived tokens at the edge through a Secure Token Service written in Go.You&#39;ll set our technical direction, lead the hardest protocol and migration work yourself, and help senior engineers own the rest. /p p Our projects include: /p ul li value= 1 strong strong class= textBold OAuth across Cells: /strong /strong Making OAuth clients, grants, and tokens work when users and organizations live in different cells /li li value= 2 strong strong class= textBold Global identities: /strong /strong One user identity that works across organizations and cells /li li value= 3 strong strong class= textBold Token consolidation: /strong /strong Reducing the number of token types and moving token issuance and validation out of the monolith /li li value= 4 strong strong class= textBold Identity for artificial intelligence (AI) agents and workloads: /strong /strong OAuth for Model Context Protocol (MCP) clients, workload identity federation, and service identities with narrow scopes /li /ul h2 What you&#39;ll do /h2 ul li value= 1 Own the technical direction for authentication protocols at GitLab, including OAuth 2.0, OIDC, SAML, and token exchange, across the Rails monolith and GATE services. /li li value= 2 Write and drive design documents and architecture decision records (ADRs) for multi-quarter work, then break that work into increments that ship behind feature flags. /li li value= 3 Lead migrations that must not break existing customers: token formats, client and grant state, and session behavior on GitLab.com, Self-Managed, and Dedicated. /li li value= 4 Be hands-on in the most complex parts of the code, in Ruby on Rails and Go, and review the designs and merge requests of other engineers. /li li value= 5 Agree interface contracts with the GATE Core, GATE Infra, Authorization, and Tenant Scale (Cells and Organizations) teams, and keep them current as the architecture changes. /li li value= 6 Treat authentication as a security and availability boundary: threat-model new flows, add rate limits and abuse controls, and lead the technical response to authentication incidents. /li li value= 7 Mentor senior and intermediate engineers on the team and raise the protocol and security knowledge of the whole group. /li li value= 8 Work asynchronously with engineers in India, Europe, and the Americas, with most decisions made in writing. /li li span data-sheets-root= 1 Take part in on-call or operational support where your team\u2019s ownership model requires it. /span /li /ul h2 What you&#39;ll bring /h2 ul li value= 1 Significant experience building and running production authentication or identity systems at scale, with technical leadership across teams that moves unclear problems to written decisions and shipped code. /li li value= 2 Deep, hands-on knowledge of OAuth 2.0 and OIDC: authorization code with Proof Key for Code Exchange (PKCE), refresh token rotation, token exchange, client registration, scopes, and JSON Web Tokens (JWTs) with signing keys and key rotation. /li li value= 3 Working knowledge of SAML 2.0 single sign-on and enterprise identity integration (LDAP, System for Cross-domain Identity Management (SCIM), or similar). /li li value= 4 Strong production experience in Ruby on Rails or Go, willingness to work in both, and experience with careful refactors, feature-flagged rollouts, and backward-compatible migrations in large, long-lived codebases. /li li value= 5 A security mindset. You think about token theft, replay, revocation, and blast radius before you think about elegance. /li li value= 6 Experience with multi-tenant software as a service (SaaS) systems, including data isolation and performance under high request volume. /li li value= 7 Clear, concise written English and comfort working in an all-rem",
    "department": "Sec Engineering",
    "veto": null,
@@ -1560,13 +1621,13 @@
    "id": "8f968015b7704d36",
    "first_seen": "2026-11-11T11:16:45.458954+00:00",
    "is_new": false,
-   "days_listed": 36
+   "days_listed": 37
   },
   {
    "title": "Staff Software Engineer, Security Foundations",
    "location": "Bangalore, India",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
-   "posted_at": "2026-11-11T05:59:38-05:00",
+   "posted_at": "2026-12-18T16:06:59-05:00",
    "description": "div class= content-intro p GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. /p p The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. a href= https://www.youtube.com/watch?v=OuZIb5zszQI Co-create the future with us /a as we build technology that transforms how the world develops software. /p p * em Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. /em /p /div h1 strong style= font-size: 14px; An overview of this role /strong /h1 p As a Staff Software Engineer, you&#39;ll help lead two important areas for GitLab Security: the data layer behind our vulnerability and dependency management capabilities, and our move toward services outside the GitLab monolith. You&#39;ll design and develop systems that ingest, store, index, and query security report data, including integrations with key third-party systems. With a strong focus on PostgreSQL and scalable backend design, your work will support security features delivered by teams across GitLab. /p p You&#39;ll take ownership of large deliverables from early ideas through implementation, working directly with product, design, frontend, and engineering partners to shape the technical and product roadmap. You&#39;ll stay hands-on across GitLab&#39;s Ruby on Rails application and newer services, including greenfield projects, while helping the team build its expertise in modular service design. /p p strong What you\u2019ll do /strong /p ul li Lead large technical deliverables from initial problem definition through delivery, often across multiple months or quarters. /li li Design and develop backend systems for vulnerability and dependency management, including security report ingestion, storage, indexing, querying, and integrations with key third-party systems. /li li Build and improve systems using Ruby on Rails and PostgreSQL, and contribute to newer services using technologies such as Go or Rust where appropriate. /li li Shape technical plans, break down complex work, and help other engineers deliver effectively. /li li Work directly with product, design, frontend, and engineering partners to make clear decisions, resolve constraints, and deliver measurable progress. /li li Influence the team&#39;s product and technical roadmap through hands-on investigation, clear proposals, and iterative delivery that demonstrates progress in each monthly release cycle. /li li Apply a security mindset when designing systems, including considering how GitLab identifies and handles malicious or vulnerable software packages. /li li Define patterns for modular services, provide technical leadership when vulnerability management work spans multiple GitLab areas, and share that expertise across GitLab Security. /li li span data-sheets-root= 1 Take part in on-call or operational support where your team\u2019s ownership model requires it. /span /li /ul p strong What you\u2019ll bring /strong /p ul li Experience leading complex backend projects from idea through delivery while remaining hands-on with design and development. /li li Strong PostgreSQL experience, including evidence of query optimization, table optimization, and write-ahead log management in data-intensive systems. /li li Strong professional experience with Ruby on Rails or nbsp; Go and comfort working in Ruby on Rails day to day. Experience with large monoliths is helpful, along with an interest in working across languages and services. /li li Experience shaping delivery plans, guiding technical decisions, and supporting the work of other engineers. /li li The ability to collaborate with a range of partners and explain technical trade-offs clearly. /li li Experience communicating with leaders, leading peers through complex delivery, identifying constraints, and moving work forward. /li li Experience using security tooling for activities such as vulnerability triage and remediation, or professional experience building vulnerability management, dependency management, or related security products. /li li Experience with large-scale data systems or established software products. We welcome transferable experience from outside the security domain. /li li Fluency in using artificial intelligence tools to improve delivery while applying sound engineering judgment. /li /ul p nbsp; /p p strong About the team /strong /p p The Vulnerability Management team contributes to GitLab&#39;s move toward modular services and will help other Security teams adopt these patterns over time. Today, we include two Staff Software Engineers, two Senior Software Engineers, and one Intermediate Software Engineer across the United Kingdom, Poland, the Netherlands, and India. You&#39;ll work closely with us, product partners, and engineering leaders across GitLab. /p p We work with clear goals and shared priorities. You&#39;ll receive clear context and outcomes, then have the space to own delivery, communicate decisions and progress, ask for help early, and work ",
    "department": "Sec Engineering",
    "veto": null,
@@ -1576,7 +1637,7 @@
     "ruby"
    ],
    "flags": [],
-   "age_days": 36,
+   "age_days": 0,
    "location_tier": 4,
    "location_label": "Bangalore",
    "experience_bucket": 2,
@@ -1610,9 +1671,9 @@
    ],
    "flags": [
     "vague culture language",
-    "posted 60 days ago"
+    "posted 61 days ago"
    ],
-   "age_days": 60,
+   "age_days": 61,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1632,7 +1693,7 @@
    "id": "f572d14f95ae5377",
    "first_seen": "2026-10-20T08:44:40.415719+00:00",
    "is_new": false,
-   "days_listed": 59
+   "days_listed": 60
   },
   {
    "title": "Product Manager II - AI ",
@@ -1648,7 +1709,7 @@
    "flags": [
     "vague culture language"
    ],
-   "age_days": 22,
+   "age_days": 23,
    "location_tier": 4,
    "location_label": "Bengaluru",
    "experience_bucket": 2,
@@ -1667,42 +1728,7 @@
    "id": "6c3444dfc5faaf4f",
    "first_seen": "2026-11-25T13:14:57.464372+00:00",
    "is_new": false,
-   "days_listed": 22
-  },
-  {
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted_at": "2026-11-03T17:51:25-05:00",
-   "description": "div class= content-intro h1 span style= font-family: helvetica, arial, sans-serif; strong span style= font-size: 24pt; About Turing /span /strong /span /h1 p span id= m_-1033525666082252048m_-8288224233410703305gmail-docs-internal-guid-39386146-7fff-394b-7c89-9e58d80485b6 Turing\u2019s mission is to accelerate superintelligence to drive real economic progress. Headquartered in San Francisco, Turing works with frontier AI labs to generate high-quality datasets, reinforcement learning environments, and frontier research benchmarks that improve model capabilities in software engineering, enterprise knowledge work, and advanced STEM reasoning. In software engineering, Turing is the largest and longest-running data provider in the category. Turing also works with Fortune 500 enterprises across financial services, life sciences, healthcare, retail, automotive, and CPG to build and deploy end-to-end agentic AI systems inside mission-critical workflows. By operating on both sides, Turing closes the loop between frontier research and enterprise deployment, turning real-world deployment signals into better data, evaluations, and more capable models. Learn more at a href= http://www.turing.com/ target= _blank data-saferedirecturl= https://www.google.com/url?q=http://www.turing.com amp;source=gmail amp;ust=1788032823652000 amp;usg=AOvVaw2LLfe9HeuAcQz5ewoGP-0C www.turing.com /a . nbsp; /span /p div nbsp; /div /div p strong Role: /strong Forward-Deployed AI Engineer \u2014 Enterprise AI br strong Location: /strong Hyderabad, India br strong Experience Level: /strong 8+ years br strong Work Model: /strong Hybrid, 3 days per week in office br strong Employment Type: /strong Full Time /p h2 Why Join Enterprise AI? /h2 p Enterprise AI is a distinct business unit within Turing, operating with the speed, focus, and ownership of a rapidly scaling startup. When it comes to applied AI in the workplace, you\u2019ll define the frontier by building beyond it. /p p You\u2019ll join the initial team of Forward-Deployed Engineers, shaping how we work while solving enterprise-grade problems for the world\u2019s leading enterprises. As a Forward-Deployed AI Engineer, you\u2019ll own outcomes end to end\u2014from identifying high-value customer problems and shaping architecture to building production systems and working directly with senior client leaders. /p p You\u2019ll develop generative AI solutions in the real world, driving measurable impact and return on investment within large institutions. Enterprise AI is intense, intellectually challenging work. It won\u2019t be for everyone, but it may be strong exactly the challenge you\u2019re looking for. /strong /p h2 As a Forward-Deployed Engineer, You Will /h2 h3 Find the Problem Worth Solving /h3 p Work directly with customers to navigate ambiguity, uncover high-value opportunities, challenge assumptions, and translate complex business needs into clear technical direction. This requires curiosity and business acumen as you discover business workflows and jointly define the outcomes an AI solution should drive. /p h3 Build Beyond the Frontier /h3 p Architect and build production AI systems, from multi-agent workflows, orchestration, tool use, context engineering, memory and state, and retrieval-augmented generation (RAG) to the APIs, data pipelines, integrations, and distributed systems that make them reliable at scale. /p h3 Own the Outcome /h3 p You won\u2019t simply be given a list of responsibilities\u2014you\u2019ll have the authority to own the outcome for your client and make a real-world impact through your work. You\u2019ll lead solutions from discovery through deployment and measurable impact while staying hands-on and owning evaluation, observability, security, reliability, latency, scalability, and cost. /p h2 The Anti-Sell /h2 p strong High ownership and intensity: /strong This role requires exceptional ownership and accountability. You\u2019ll work with clients who have uncompromising expectations for quality, making this a demanding environment\u2014and an ideal proving ground for people who seek difficult, high-impact challenges. /p p strong Client-first and hybrid: /strong This role is based in Bengaluru or Hyderabad and requires working from the office three days per week. Candidates must currently be based in one of these two cities. Relocation assistance is not available. /p p strong You\u2019ll help write the playbook: /strong Enterprise AI operates like a startup. You may not always have an established process or playbook because you\u2019ll be expected to apply your expertise, judgment, and technical depth to create one. /p h2 Our Forward-Deployed Engineers Typically Have /h2 p strong Deep production engineering experience: /strong Typically 8+ years building and operating sophisticated software systems, with expertise in Python, backend systems, APIs, databases, distributed systems, system design, and cloud infrastructure. /p p strong Hands-on agentic AI experience: /strong Experience building production LLM and agent systems using orchestration, tool use, context engineering, memory and state, retrieval, and multistep workflows. /p p strong Strong retrieval depth: /strong Experience building and improving production retrieval systems, with a practical understanding of embeddings, vector and hybrid search, reranking, evaluation, and diagnosing retrieval quality. /p p strong End-to-end systems ownership: /strong A track record of taking complex systems from architecture through deployment and scale, with a practical understanding of evaluation, observability, reliability, security, guardrails, latency, scalability, and cost. /p p strong Exceptional customer and technical leadership: /strong The ability to enter unfamiliar environments, earn trust quickly, navigate ambiguity, challenge assumptions constructively, and communicate effectively with senior engineers and business executives. /p p strong Client-ready communication: /strong The ability to explain technical concepts clearly, navigate ambiguity, work with stakeholders, and re",
-   "department": "Enterprise AI",
-   "veto": null,
-   "skill_gaps": [],
-   "flags": [],
-   "age_days": 44,
-   "location_tier": 5,
-   "location_label": "Hyderabad",
-   "experience_bucket": 2,
-   "experience_note": "8+ yrs",
-   "salary_lpa": null,
-   "match_score": 66,
-   "match_hits": [
-    "ai engineer",
-    "multi-agent",
-    "embeddings",
-    "guardrails",
-    "evaluation",
-    "vector",
-    "python",
-    "rag"
-   ],
-   "company": "Turing",
-   "company_tier": "global",
-   "portal": "greenhouse",
-   "id": "b12da8b27b841f15",
-   "first_seen": "2026-09-25T08:59:06.248875+00:00",
-   "is_new": false,
-   "days_listed": 84
+   "days_listed": 23
   },
   {
    "title": "Lead Software Engineer - Full Stack",
@@ -1714,9 +1740,9 @@
    "veto": null,
    "skill_gaps": [],
    "flags": [
-    "posted 157 days ago"
+    "posted 158 days ago"
    ],
-   "age_days": 157,
+   "age_days": 158,
    "location_tier": 5,
    "location_label": "Hyderabad",
    "experience_bucket": 2,
@@ -1733,6 +1759,67 @@
    "first_seen": "2026-09-07T09:50:21.309043+00:00",
    "is_new": false,
    "days_listed": 102
+  },
+  {
+   "title": "Senior Software Engineer",
+   "location": "Pune, India",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-274374",
+   "posted_at": "Posted Yesterday",
+   "description": "R-274374",
+   "department": "",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [
+    "thin description"
+   ],
+   "age_days": null,
+   "location_tier": 6,
+   "location_label": "Pune",
+   "experience_bucket": 2,
+   "experience_note": "Senior title",
+   "salary_lpa": null,
+   "match_score": 20,
+   "match_hits": [
+    "software engineer"
+   ],
+   "company": "Mastercard",
+   "company_tier": "india",
+   "portal": "workday",
+   "id": "31a4690d5a4b46ec",
+   "duplicates": 1,
+   "first_seen": "2026-12-19T09:29:26.796618+00:00",
+   "is_new": true,
+   "days_listed": 0
+  },
+  {
+   "title": "Lead Software Engineer",
+   "location": "Pune, India",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Software-Engineer_R-293570-1",
+   "posted_at": "Posted Yesterday",
+   "description": "R-293570",
+   "department": "",
+   "veto": null,
+   "skill_gaps": [],
+   "flags": [
+    "thin description"
+   ],
+   "age_days": null,
+   "location_tier": 6,
+   "location_label": "Pune",
+   "experience_bucket": 2,
+   "experience_note": "Senior title",
+   "salary_lpa": null,
+   "match_score": 20,
+   "match_hits": [
+    "software engineer"
+   ],
+   "company": "Mastercard",
+   "company_tier": "india",
+   "portal": "workday",
+   "id": "d4025f061785ee02",
+   "first_seen": "2026-12-19T09:29:26.796618+00:00",
+   "is_new": true,
+   "days_listed": 0
   }
  ]
 }
