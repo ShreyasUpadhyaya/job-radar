@@ -780,10 +780,10 @@
     "source": "custom portal"
   },
   "Coursera": {
-    "ats": "greenhouse",
+    "ats": "custom",
     "careers": "https://careers.coursera.com/homepage",
-    "slug": "coursera",
-    "source": "guessed slug coursera, identity checked"
+    "slug": "",
+    "source": "guess failed identity check"
   },
   "Crescendo Global": {
     "ats": "custom",
@@ -1573,7 +1573,7 @@
   },
   "ITC": {
     "ats": "custom",
-    "careers": "https://itcportal.com/careers.html",
+    "careers": "https://itcportal.com/",
     "slug": "",
     "source": "custom portal"
   },
@@ -1747,9 +1747,9 @@
   },
   "PeopleStrong": {
     "ats": "custom",
-    "careers": "https://careers.peoplestrong.com/",
+    "careers": "https://www.peoplestrong.com/",
     "slug": "",
-    "source": "custom portal"
+    "source": "unreachable"
   },
   "PharmEasy": {
     "ats": "darwinbox",
@@ -1789,9 +1789,9 @@
   },
   "Quadrangle": {
     "ats": "custom",
-    "careers": "https://www.quadrangle.in/",
+    "careers": "https://www.quadrangle.in",
     "slug": "",
-    "source": "unreachable"
+    "source": "custom portal"
   },
   "Randstad India": {
     "ats": "custom",
@@ -1879,7 +1879,7 @@
   },
   "Sutra HR": {
     "ats": "custom",
-    "careers": "https://www.sutrahr.com/contact-us/",
+    "careers": "https://www.sutrahr.com/career/",
     "slug": "",
     "source": "custom portal"
   },
